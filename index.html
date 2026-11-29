@@ -4,558 +4,826 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Prima Wijaya Siswanto · Product design lead</title>
-<meta name="description" content="Prima Wijaya Siswanto, product design lead in Indonesia. Four case studies, told as short films: AI products, mine operations, compliance and auto financing.">
+<meta name="description" content="Prima Wijaya Siswanto, Head of UI/UX at S-Quantum Engine. Product design for mines, banks and insurers: four case studies as short films, plus shipped products.">
 <meta property="og:title" content="Prima Wijaya Siswanto · Product design lead">
-<meta property="og:description" content="Prima Wijaya Siswanto, product design lead in Indonesia. Four case studies, told as short films: AI products, mine operations, compliance and auto financing.">
+<meta property="og:description" content="Prima Wijaya Siswanto, Head of UI/UX at S-Quantum Engine. Product design for mines, banks and insurers: four case studies as short films, plus shipped products.">
 <meta property="og:image" content="/assets/og.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#111110">
+<meta name="theme-color" content="#fafaf9">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111110'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%233fb6b0'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="assets/prima-cutout.webp">
 <style>
-body{margin:0;background:#111110}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-a{color:#3fb6b0}a:hover{color:#5cc7c1}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #eeeeec;outline-offset:3px;border-radius:999px}
+body{margin:0;background:#fafaf9}
+body:has(.pf[data-theme=dark]){background:#111110}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+.pf{--bg:#fafaf9;--surface:#f1f0ec;--fg:#1c1c19;--muted:#5c5a54;--subtle:#6b6963;--line:#e6e4df;--line-strong:#d4d2cb;--accent:#0b7671;--accent-hover:#08605c;--accent-2:#3a9e98;--header-bg:rgba(250,250,249,.86);--pill-bg:rgba(250,250,249,.92);--chip-bg:rgba(250,250,249,.72);--glow-blend:multiply;color-scheme:light}
+.pf[data-theme=dark],.pf .th-dark{--bg:#111110;--surface:#191918;--fg:#eeeeec;--muted:#b5b3ad;--subtle:#8a8880;--line:#2a2a28;--line-strong:#3b3a37;--accent:#3fb6b0;--accent-hover:#5cc7c1;--accent-2:#7fd6d1;--header-bg:rgba(17,17,16,.82);--pill-bg:rgba(17,17,16,.84);--chip-bg:rgba(17,17,16,.6);--glow-blend:screen;color-scheme:dark}
+.pf a{color:var(--accent)}.pf a:hover{color:var(--accent-hover)}
+.pf a:focus-visible,.pf button:focus-visible,.pf input:focus-visible{outline:2px solid var(--fg);outline-offset:3px;border-radius:999px}
+.pf .icon-btn>span{grid-area:1/1;display:block;transition:opacity .25s,transform .4s cubic-bezier(.2,.8,.2,1)}.pf:not([data-theme=dark]) .i-sun,.pf[data-theme=dark] .i-moon{opacity:0;transform:rotate(-60deg) scale(.5)}
+@media (hover:hover){.pf .icon-btn:hover,.pf .ship:hover{border-color:var(--muted)!important}.pf .ship:hover{background:var(--surface)!important}}
+.pf .hero-cv{opacity:0;transition:opacity 1.2s}.pf .hero-cv.on{opacity:1}
 @keyframes thFade{from{opacity:0}to{opacity:1}}
 @keyframes thRise{from{opacity:0;transform:translateY(24px) scale(.94)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-*{box-sizing:border-box}
-.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .03em .14em;margin:-.04em .22em -.14em -.03em}
-.ch{display:inline-block;transform:translateY(112%) rotate(6deg);transition:transform 1s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i) * 24ms)}
-.in .ch,.no-motion .ch{transform:none}
-.fade{opacity:0;transform:translateY(24px);transition:opacity .9s .25s,transform 1.1s .25s cubic-bezier(.16,1,.3,1)}
-.in .fade,.in.fade,.no-motion .fade{opacity:1;transform:none}
-.cy{grid-area:1/1;color:#3fb6b0;opacity:0;transform:translateY(.35em);filter:blur(8px);transition:opacity .7s,transform .9s cubic-bezier(.2,.8,.2,1),filter .7s}
-.cy.on{opacity:1;transform:none;filter:none}
-#th[hidden]{display:none!important}
-#th.open{animation:thFade .35s ease-out}#th.open #th-stage{animation:thRise .6s cubic-bezier(.16,1,.3,1)}
-#th-stage:fullscreen{width:100%;padding:16px;background:#000;justify-content:center}
-@media (max-width:760px){[data-glow]{display:none}}
-
+@media (max-width:860px){
+.pf .hero-sec{height:auto!important}
+.pf .hero-pin{position:relative!important;height:auto!important;min-height:0!important;display:flex;flex-direction:column}
+.pf .hero-inner{order:1;padding-top:40px!important;padding-bottom:0!important}
+.pf .hero-cv{position:relative!important;order:2;height:320px!important;inset:auto!important}
+.pf .hero-veil{display:none}
+}
+@media (max-width:760px),(pointer:coarse){.pf [data-glow]{display:none}}
+@media (max-width:560px){.pf .nav-opt{display:none!important}.pf .brand{font-size:15px!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pf *{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div style="position: relative; overflow-x: clip; background: #111110; color: #eeeeec; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 16px; line-height: 24px">
-<header style="position: sticky; top: 0; z-index: 20; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: 10px; padding-bottom: 10px; background: rgba(17, 17, 16, 0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid #2a2a28">
-<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px">
-<a href="#top" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; line-height: 24px; font-weight: 600; letter-spacing: -0.01em; color: #eeeeec; text-decoration: none">Prima Wijaya Siswanto</a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px">
-<nav aria-label="Sections" style="display: flex; flex-wrap: wrap"><a href="#work" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 14px; line-height: 20px; color: #b5b3ad; text-decoration: none">Work</a><a href="#about" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 14px; line-height: 20px; color: #b5b3ad; text-decoration: none">About</a><a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 14px; line-height: 20px; color: #b5b3ad; text-decoration: none">Contact</a></nav>
-<span aria-hidden="true" style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad; font-variant-numeric: tabular-nums; min-width: 56px; text-align: right" id="counter">00 / 04</span>
+<div id="app"></div>
+<noscript><div style="max-width:640px;margin:64px auto;padding:0 24px;font-family:system-ui,sans-serif;line-height:1.5"><h1>Prima Wijaya Siswanto</h1><p>Head of UI/UX, S-Quantum Engine. This portfolio needs JavaScript for its films.</p><p><a href="mailto:primawijayas@gmail.com">primawijayas@gmail.com</a> · <a href="https://linkedin.com/in/primaws">LinkedIn</a></p></div></noscript>
+<template id="dc">
+<div class="pf" data-theme="{{ theme }}" style="position: relative; overflow-x: clip; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 16px; line-height: 24px">
+<header style="position: sticky; top: 0; z-index: 20; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: 10px; padding-bottom: 10px; background: var(--header-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line)">
+<div style="max-width: 1312px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 8px 16px">
+<a href="#top" class="brand" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; line-height: 24px; font-weight: 600; letter-spacing: -0.01em; color: var(--fg); text-decoration: none">Prima Wijaya Siswanto</a>
+<div style="display: flex; align-items: center; gap: 4px 8px">
+<nav aria-label="Sections" style="display: flex"><a href="#work" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 14px; line-height: 20px; color: var(--muted); text-decoration: none">Work</a><a href="#shipped" class="nav-opt" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 14px; line-height: 20px; color: var(--muted); text-decoration: none">Shipped</a><a href="#about" class="nav-opt" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 14px; line-height: 20px; color: var(--muted); text-decoration: none">About</a><a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 14px; line-height: 20px; color: var(--muted); text-decoration: none">Contact</a></nav>
+<button type="button" class="icon-btn" onClick="{{ toggleTheme }}" aria-label="{{ themeLabel }}" aria-pressed="{{ themePressed }}" style="display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; border-radius: 999px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); cursor: pointer"><span class="i-moon"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display: block"><path d="M20.5 14.1A8.5 8.5 0 1 1 9.9 3.5a6.8 6.8 0 0 0 10.6 10.6z"></path></svg></span><span class="i-sun"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display: block"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 1.8v2.2M12 20v2.2M4.8 4.8l1.55 1.55M17.65 17.65l1.55 1.55M1.8 12H4M20 12h2.2M4.8 19.2l1.55-1.55M17.65 6.35l1.55-1.55"></path></svg></span></button>
 </div>
 </div>
 </header>
 <main id="top">
-<section data-key="hero" id="hero" style="position: relative; overflow: hidden">
-<canvas id="heroCv" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0"></canvas>
-<div style="position: relative; z-index: 1; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(88px, 11vw, 160px); padding-bottom: clamp(220px, 24vw, 340px)">
-<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 40px clamp(32px, 5vw, 72px)">
-<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: clamp(20px, 3vw, 32px)">
-<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad"><span>Product design lead</span><span>Head of UI/UX, S-Quantum Engine</span><span>Tangerang, Indonesia</span><a href="https://www.credly.com/badges/a6812cb3-4ea7-4d04-8253-3d67051f788a/public_url" target="_blank" rel="noopener" style="color: #3fb6b0; text-decoration: underline; text-underline-offset: 3px">Claude Certified Architect</a></p>
-<h1 aria-label="I design products people trust when it counts." style="margin: 0; max-width: 14ch; font-size: clamp(44px, 6.6vw, 104px); line-height: 0.96; font-weight: 400; letter-spacing: -0.055em; color: #eeeeec"><span class="w" aria-hidden="true"><span class="ch" style="--i: 0">I</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 1">d</span><span class="ch" style="--i: 2">e</span><span class="ch" style="--i: 3">s</span><span class="ch" style="--i: 4">i</span><span class="ch" style="--i: 5">g</span><span class="ch" style="--i: 6">n</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 7">p</span><span class="ch" style="--i: 8">r</span><span class="ch" style="--i: 9">o</span><span class="ch" style="--i: 10">d</span><span class="ch" style="--i: 11">u</span><span class="ch" style="--i: 12">c</span><span class="ch" style="--i: 13">t</span><span class="ch" style="--i: 14">s</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 15">p</span><span class="ch" style="--i: 16">e</span><span class="ch" style="--i: 17">o</span><span class="ch" style="--i: 18">p</span><span class="ch" style="--i: 19">l</span><span class="ch" style="--i: 20">e</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 21">t</span><span class="ch" style="--i: 22">r</span><span class="ch" style="--i: 23">u</span><span class="ch" style="--i: 24">s</span><span class="ch" style="--i: 25">t</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 26">w</span><span class="ch" style="--i: 27">h</span><span class="ch" style="--i: 28">e</span><span class="ch" style="--i: 29">n</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 30">i</span><span class="ch" style="--i: 31">t</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 32">c</span><span class="ch" style="--i: 33">o</span><span class="ch" style="--i: 34">u</span><span class="ch" style="--i: 35">n</span><span class="ch" style="--i: 36">t</span><span class="ch" style="--i: 37">s</span><span class="ch" style="--i: 38">.</span></span></h1>
-<p style="margin: 0; font-size: clamp(24px, 3vw, 40px); line-height: 1.15; letter-spacing: -0.03em; color: #b5b3ad">
-<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Designed for answers people can act on, for the people who run the pit, for the people who sign off, and to close the deal.</span>
-<span aria-hidden="true" style="display: inline-flex; flex-wrap: wrap; gap: 0 0.28em"><span>Designed</span><span style="display: inline-grid">
-<span class="cy on">for answers people can act on.</span><span class="cy">for the people who run the pit.</span><span class="cy">for the people who sign off.</span><span class="cy">to close the deal.</span>
-</span></span>
-</p>
-<p style="margin: 8px 0 0; font-size: 18px; line-height: 28px; color: #b5b3ad; max-width: 60ch">I’m Prima. For 15 years I’ve designed products for work with real stakes: mine operations, regulatory compliance, lending and insurance. I turn complex operations into clear next steps, for the supervisor on site and the auditor signing off. Today I lead UI/UX at S-Quantum Engine, taking enterprise platforms from discovery to production-ready code.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
-<a href="#work" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; background: #eeeeec; color: #111110; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none">Watch the work</a>
-<a href="mailto:primawijayas@gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; border: 1px solid #3b3a37; color: #eeeeec; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none">Email me</a>
-<a href="https://linkedin.com/in/primaws" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; border: 1px solid #3b3a37; color: #eeeeec; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none">LinkedIn</a>
+<section data-key="hero" class="hero-sec" ref="{{ secRef.hero }}" onPointerMove="{{ onHeroMove }}" aria-labelledby="hero-title" style="position: relative; height: 190vh">
+<div class="hero-pin" style="position: sticky; top: 0; height: 100vh; min-height: 680px; overflow: hidden">
+<canvas class="{{ heroCvClass }}" ref="{{ heroCvRef }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0"></canvas>
+<div class="hero-veil" aria-hidden="true" style="position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(90deg, var(--bg) 0%, var(--bg) 26%, transparent 58%)"></div>
+<div class="hero-inner" style="position: relative; z-index: 1; height: 100%; box-sizing: border-box; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: 88px; padding-bottom: 48px; display: flex; flex-direction: column; justify-content: center">
+<div style="width: 100%; max-width: 1312px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(24px, 3vw, 36px); opacity: {{ rv.hero.op }}; transform: translateY({{ rv.hero.ty }}); transition: opacity 1s, transform 1.2s cubic-bezier(0.16, 1, 0.3, 1)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="display: flex; align-items: center; gap: 14px">
+<span style="position: relative; display: block; flex: 0 0 auto; width: 64px; height: 64px; border-radius: 999px; overflow: hidden; background: var(--surface); border: 1px solid var(--line-strong)"><img src="assets/prima-cutout.webp" alt="Prima Wijaya Siswanto" style="position: absolute; left: 50%; top: -1px; width: 180%; max-width: none; height: auto; transform: translateX(-50%)"></span>
+<span style="display: flex; flex-direction: column"><span style="font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: -0.01em; color: var(--fg)">Prima Wijaya Siswanto</span><span style="font-size: 14px; line-height: 20px; color: var(--muted)">Head of UI/UX · S-Quantum Engine</span></span>
+</div>
+<a href="https://www.credly.com/badges/a6812cb3-4ea7-4d04-8253-3d67051f788a/public_url" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 4px 16px 4px 4px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--chip-bg); color: var(--fg); text-decoration: none"><img src="assets/claude-certified-architect.png" alt="" style="display: block; width: 40px; height: 40px; object-fit: contain"><span style="font-size: 13px; line-height: 16px; font-weight: 500">Claude Certified Architect, Foundations<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (verify on Credly, opens in a new tab)</span></span></a>
+</div>
+<h1 id="hero-title" aria-label="{{ hero.label }}" style="margin: 0; max-width: 11ch; font-size: clamp(44px, 7vw, 112px); line-height: 0.95; font-weight: 400; letter-spacing: -0.055em; color: var(--fg)">
+<sc-for list="{{ hero.words }}" as="w" hint-placeholder-count="4">
+<span aria-hidden="true" style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0.04em 0.03em 0.14em; margin: -0.04em 0.22em -0.14em -0.03em">
+<sc-for list="{{ w.chars }}" as="ch" hint-placeholder-count="5"><span style="{{ ch.style }}">{{ ch.c }}</span></sc-for>
+</span>
+</sc-for>
+</h1>
+<p style="margin: 0; max-width: 44ch; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.45; color: var(--muted)">I design software for mines, banks and insurers, where a mistake costs money or someone’s safety.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; border-radius: 999px; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none; padding: 0 20px 0 22px; background: var(--fg); color: var(--bg)">Watch the work<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M12 5v14"></path><path d="m6 13 6 6 6-6"></path></svg></a>
+<a href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; border-radius: 999px; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none; padding: 0 18px 0 20px; border: 1px solid var(--line-strong); color: var(--fg)">Contact me<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M12 5v14"></path><path d="m6 13 6 6 6-6"></path></svg></a>
 </div>
 </div>
-<figure style="flex: 0 1 360px; min-width: 220px; margin: 0 0 calc(-1 * clamp(120px, 14vw, 220px)); position: relative">
-<img src="assets/prima-cutout.webp" alt="Portrait of Prima Wijaya Siswanto" class="fade" style="display: block; width: 100%; aspect-ratio: 606 / 1123; object-fit: contain; filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55))">
-</figure>
 </div>
 </div>
 </section>
-<section aria-labelledby="how-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); border-top: 1px solid #2a2a28">
-<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(32px, 4vw, 56px)">
-<h2 id="how-title" style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; font-weight: 400; letter-spacing: -0.03em">How I work</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 28px clamp(24px, 3vw, 48px)"><div style="flex: 1 1 260px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 14px"><h3 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: #eeeeec">Built for the field</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 24px; color: #b5b3ad">Basic phones, weak signal, busy people. I design for real conditions, so the product works everywhere, not only in the demo.</p></div><div style="flex: 1 1 260px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 14px"><h3 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: #eeeeec">AI explains, people decide</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 24px; color: #b5b3ad">AI recommends and shows its working. People approve, adjust or override, and the product keeps the record.</p></div><div style="flex: 1 1 260px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 14px"><h3 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: #eeeeec">Proven at the edge</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 24px; color: #b5b3ad">I pilot at the remote site first, where it is hardest. What works there scales to head office with confidence.</p></div></div>
-<div style="display: flex; flex-wrap: wrap; gap: 28px clamp(24px, 3vw, 48px)"><div style="flex: 1 1 200px; min-width: 0"><p style="margin: 0; font-size: clamp(36px, 4vw, 56px); line-height: 1; font-weight: 400; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; color: #eeeeec">15+</p><p style="margin: 8px 0 0; font-size: 14px; line-height: 20px; color: #b5b3ad">years in product design</p></div><div style="flex: 1 1 200px; min-width: 0"><p style="margin: 0; font-size: clamp(36px, 4vw, 56px); line-height: 1; font-weight: 400; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; color: #eeeeec">8</p><p style="margin: 8px 0 0; font-size: 14px; line-height: 20px; color: #b5b3ad">enterprise platforms shipped</p></div><div style="flex: 1 1 200px; min-width: 0"><p style="margin: 0; font-size: clamp(36px, 4vw, 56px); line-height: 1; font-weight: 400; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; color: #eeeeec">5</p><p style="margin: 8px 0 0; font-size: 14px; line-height: 20px; color: #b5b3ad">industries: mining, fuel logistics, fleet, finance, insurance</p></div></div>
+<section aria-labelledby="how-title" style="position: relative; z-index: 2; background: var(--bg); padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(64px, 8vw, 112px); padding-bottom: clamp(56px, 7vw, 96px); border-top: 1px solid var(--line)">
+<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 4vw, 56px)">
+<h2 id="how-title" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">How I work</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 28px clamp(24px, 3vw, 48px)"><div style="flex: 1 1 200px; min-width: 0"><p style="margin: 0; font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 400; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; color: var(--fg)">11</p><p style="margin: 8px 0 0; font-size: 14px; line-height: 20px; color: var(--muted)">years in product design</p></div><div style="flex: 1 1 200px; min-width: 0"><p style="margin: 0; font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 400; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; color: var(--fg)">16</p><p style="margin: 8px 0 0; font-size: 14px; line-height: 20px; color: var(--muted)">enterprise platforms designed</p></div><div style="flex: 1 1 200px; min-width: 0"><p style="margin: 0; font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 400; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; color: var(--fg)">5</p><p style="margin: 8px 0 0; font-size: 14px; line-height: 20px; color: var(--muted)">industries, from mining to insurance</p></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px clamp(24px, 3vw, 48px)"><div style="flex: 1 1 260px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 14px"><h3 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--fg)">Built for the field</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 24px; color: var(--muted)">Cheap phones, weak signal, no time to read.</p></div><div style="flex: 1 1 260px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 14px"><h3 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--fg)">AI suggests, people decide</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 24px; color: var(--muted)">Every recommendation shows its working and can be overridden.</p></div><div style="flex: 1 1 260px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 14px"><h3 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--fg)">Pilot at the edge</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 24px; color: var(--muted)">Test at the remote site first. If it works there, it works anywhere.</p></div></div>
 </div>
 </section>
-<section id="work" aria-labelledby="work-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 128px); border-top: 1px solid #2a2a28">
-<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
-<h2 id="work-title" style="margin: 0; font-size: clamp(44px, 6vw, 88px); line-height: 0.98; font-weight: 400; letter-spacing: -0.05em">Four films.<span style="display: block; color: #b5b3ad">Lights off.</span></h2>
-<p style="margin: 0; font-size: 18px; line-height: 28px; color: #b5b3ad; max-width: 52ch">Four products I led the design of, each told in under a minute. Under every film: the problem, my part, the decision that mattered, and how the result was measured.</p>
-<p style="margin: 8px 0 0; display: flex; align-items: center; gap: 12px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad"><span aria-hidden="true" style="display: inline-block; width: 44px; height: 1px; background: #eeeeec"></span>Scroll · total runtime 03:05 · sound on</p>
+<section id="work" aria-labelledby="work-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 128px); border-top: 1px solid var(--line)">
+<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px">
+<h2 id="work-title" style="margin: 0; font-size: clamp(44px, 6vw, 88px); line-height: 0.98; font-weight: 400; letter-spacing: -0.05em">Selected work</h2>
+<p style="margin: 0; font-size: 18px; line-height: 28px; color: var(--muted)">Four products I led. One minute each.</p>
 </div>
 </section>
-<section id="film-01" data-key="f0" aria-labelledby="film-01-title" style="position: relative; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 10vw, 140px); padding-bottom: clamp(48px, 6vw, 80px)">
-<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 52px)">
+<section id="film-01" data-key="f0" ref="{{ secRef.f0 }}" aria-labelledby="film-01-title" style="position: relative; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(64px, 9vw, 128px); padding-bottom: clamp(40px, 5vw, 72px)">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 48px)">
 <div style="position: relative">
-<canvas data-glow="0" aria-hidden="true" style="position: absolute; left: -65%; top: -95%; width: 230%; height: 290%; pointer-events: none; mix-blend-mode: screen; z-index: 0"></canvas>
-<div style="position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000000">
-<video data-pv="0" muted src="assets/glass-box.mp4" poster="assets/glass-box.jpg" loop="true" playsinline="true" preload="metadata" aria-hidden="true" tabindex="-1" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
-<button type="button" data-open="0" aria-label="Play film 01, The Glass Box, 00:48, with sound" style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px; border: 0; background: none; cursor: pointer; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif">
-<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 8px 16px 8px 9px; border-radius: 999px; background: rgba(17, 17, 16, 0.84); color: #eeeeec; font-size: 14px; line-height: 20px; font-weight: 500">
-<span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: #eeeeec; padding-left: 2px; box-sizing: border-box"><svg aria-hidden="true" width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" fill="#111110"></path></svg></span>Play with sound<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">00:48</span>
+<canvas data-glow="true" ref="{{ cvRef0 }}" aria-hidden="true" style="position: absolute; left: -40%; top: -32%; width: 180%; height: 150%; pointer-events: none; mix-blend-mode: var(--glow-blend); z-index: 0"></canvas>
+<div style="position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000000">
+<video ref="{{ vidRef0 }}" src="assets/ai-products-film.mp4" poster="assets/ai-products-poster.jpg" loop="true" playsinline="true" preload="metadata" aria-hidden="true" tabindex="-1" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
+<button type="button" onClick="{{ open0 }}" aria-label="Play film: AI answers you can check, 00:48, with sound" style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px; border: 0; background: none; cursor: pointer; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif">
+<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 8px 16px 8px 9px; border-radius: 999px; background: var(--pill-bg); color: var(--fg); font-size: 14px; line-height: 20px; font-weight: 500">
+<span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: var(--fg); padding-left: 2px; box-sizing: border-box"><svg aria-hidden="true" width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" style="fill: var(--bg)"></path></svg></span>Play film<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)">00:48</span>
 </span>
 </button>
 </div>
 </div>
-<div class="fade" style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 32px clamp(32px, 5vw, 80px); align-items: flex-start">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad"><span style="color: #3fb6b0; font-weight: 600">01</span> · AI products · Finance Copilot, Pit Forecast</p>
-<h2 id="film-01-title" aria-label="The Glass Box" style="margin: 0; font-size: clamp(44px, 6vw, 88px); line-height: 0.98; font-weight: 400; letter-spacing: -0.05em; color: #eeeeec"><span class="w" aria-hidden="true"><span class="ch" style="--i: 0">T</span><span class="ch" style="--i: 1">h</span><span class="ch" style="--i: 2">e</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 3">G</span><span class="ch" style="--i: 4">l</span><span class="ch" style="--i: 5">a</span><span class="ch" style="--i: 6">s</span><span class="ch" style="--i: 7">s</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 8">B</span><span class="ch" style="--i: 9">o</span><span class="ch" style="--i: 10">x</span></span></h2>
-<p style="margin: 8px 0 0; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.3; letter-spacing: -0.015em; color: #b5b3ad; max-width: 26ch">Designed for answers people can <span style="color: #eeeeec">act on.</span></p>
-</div>
-<div style="flex: 1.25 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<dl style="margin: 0; display: flex; flex-direction: column; gap: 16px">
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">The problem</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">AI can answer almost anything. Finance teams and mine planners still would not act on an answer they could not check.</dd></div>
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">My part</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Led the design of both products, from discovery to production-ready code.</dd></div>
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">The decision that mattered</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Every answer shows its working: the data behind it and how sure it is. Every rain forecast is scored against the rain that actually fell.</dd></div>
-</dl>
-<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">~252 hrs</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">of finance staff time saved a month</p>
-
-</div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">76–84%</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">rainfall accuracy in backtests</p>
-<p style="margin: 6px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #8a8880">Backtested on 2024–25 site data</p>
-</div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">+26 pts</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">more accurate than the old forecast</p>
-<p style="margin: 6px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #8a8880">Against the 2025 forecast in use</p>
-</div></div>
-</div>
-</div>
-</div>
-</section><section id="film-02" data-key="f1" aria-labelledby="film-02-title" style="position: relative; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 10vw, 140px); padding-bottom: clamp(48px, 6vw, 80px)">
-<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 52px)">
-<div style="position: relative">
-<canvas data-glow="1" aria-hidden="true" style="position: absolute; left: -65%; top: -95%; width: 230%; height: 290%; pointer-events: none; mix-blend-mode: screen; z-index: 0"></canvas>
-<div style="position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000000">
-<video data-pv="1" muted src="assets/the-pit.mp4" poster="assets/the-pit.jpg" loop="true" playsinline="true" preload="metadata" aria-hidden="true" tabindex="-1" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
-<button type="button" data-open="1" aria-label="Play film 02, The Pit, 00:47, with sound" style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px; border: 0; background: none; cursor: pointer; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif">
-<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 8px 16px 8px 9px; border-radius: 999px; background: rgba(17, 17, 16, 0.84); color: #eeeeec; font-size: 14px; line-height: 20px; font-weight: 500">
-<span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: #eeeeec; padding-left: 2px; box-sizing: border-box"><svg aria-hidden="true" width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" fill="#111110"></path></svg></span>Play with sound<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">00:47</span>
+<div style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 28px clamp(32px, 5vw, 72px); align-items: flex-start; opacity: {{ rv.f0.op }}; transform: translateY({{ rv.f0.ty }}); transition: opacity 0.9s 0.2s, transform 1.1s 0.2s cubic-bezier(0.16, 1, 0.3, 1)">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)"><span style="color: var(--accent); font-weight: 600">01</span> · AI products · Finance Copilot, Pit Forecast</p>
+<h2 id="film-01-title" aria-label="{{ t0.label }}" style="margin: 0; max-width: 14ch; font-size: clamp(36px, 4.6vw, 68px); line-height: 1; font-weight: 400; letter-spacing: -0.045em; color: var(--fg)">
+<sc-for list="{{ t0.words }}" as="w" hint-placeholder-count="4">
+<span aria-hidden="true" style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0.04em 0.03em 0.14em; margin: -0.04em 0.22em -0.14em -0.03em">
+<sc-for list="{{ w.chars }}" as="ch" hint-placeholder-count="5"><span style="{{ ch.style }}">{{ ch.c }}</span></sc-for>
 </span>
-</button>
+</sc-for>
+</h2>
 </div>
-</div>
-<div class="fade" style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 32px clamp(32px, 5vw, 80px); align-items: flex-start">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad"><span style="color: #3fb6b0; font-weight: 600">02</span> · Mining operations · OneMap, BeIKK, BeGIS, BeFMS</p>
-<h2 id="film-02-title" aria-label="The Pit" style="margin: 0; font-size: clamp(44px, 6vw, 88px); line-height: 0.98; font-weight: 400; letter-spacing: -0.05em; color: #eeeeec"><span class="w" aria-hidden="true"><span class="ch" style="--i: 0">T</span><span class="ch" style="--i: 1">h</span><span class="ch" style="--i: 2">e</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 3">P</span><span class="ch" style="--i: 4">i</span><span class="ch" style="--i: 5">t</span></span></h2>
-<p style="margin: 8px 0 0; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.3; letter-spacing: -0.015em; color: #b5b3ad; max-width: 26ch">Designed for the people who run <span style="color: #eeeeec">the pit.</span></p>
-</div>
-<div style="flex: 1.25 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<dl style="margin: 0; display: flex; flex-direction: column; gap: 16px">
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">The problem</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Most of the mine ran on paper and spreadsheets. Permits waited for signatures, and hazards were spread across four tools.</dd></div>
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">My part</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Set one design language for four apps, and kept it consistent as each team shipped.</dd></div>
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">The decision that mattered</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">One set of components and status colours across all four apps, so a supervisor who learns one can read them all.</dd></div>
-</dl>
-<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">77%</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">faster incident reporting, with live alerts</p>
-
-</div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">Days → hours</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">for road condition reports</p>
-<p style="margin: 6px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #8a8880">Drone imagery replaced manual surveys</p>
-</div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">4 apps</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">on one design language</p>
-<p style="margin: 6px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #8a8880">OneMap, BeIKK, BeGIS, BeFMS</p>
-</div></div>
-</div>
-</div>
-</div>
-</section><section id="film-03" data-key="f2" aria-labelledby="film-03-title" style="position: relative; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 10vw, 140px); padding-bottom: clamp(48px, 6vw, 80px)">
-<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 52px)">
-<div style="position: relative">
-<canvas data-glow="2" aria-hidden="true" style="position: absolute; left: -65%; top: -95%; width: 230%; height: 290%; pointer-events: none; mix-blend-mode: screen; z-index: 0"></canvas>
-<div style="position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000000">
-<video data-pv="2" muted src="assets/the-river.mp4" poster="assets/the-river.jpg" loop="true" playsinline="true" preload="metadata" aria-hidden="true" tabindex="-1" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
-<button type="button" data-open="2" aria-label="Play film 03, The River, 00:44, with sound" style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px; border: 0; background: none; cursor: pointer; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif">
-<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 8px 16px 8px 9px; border-radius: 999px; background: rgba(17, 17, 16, 0.84); color: #eeeeec; font-size: 14px; line-height: 20px; font-weight: 500">
-<span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: #eeeeec; padding-left: 2px; box-sizing: border-box"><svg aria-hidden="true" width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" fill="#111110"></path></svg></span>Play with sound<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">00:44</span>
-</span>
-</button>
-</div>
-</div>
-<div class="fade" style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 32px clamp(32px, 5vw, 80px); align-items: flex-start">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad"><span style="color: #3fb6b0; font-weight: 600">03</span> · Mining compliance · Smart Shipping, BeRegulation</p>
-<h2 id="film-03-title" aria-label="The River" style="margin: 0; font-size: clamp(44px, 6vw, 88px); line-height: 0.98; font-weight: 400; letter-spacing: -0.05em; color: #eeeeec"><span class="w" aria-hidden="true"><span class="ch" style="--i: 0">T</span><span class="ch" style="--i: 1">h</span><span class="ch" style="--i: 2">e</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 3">R</span><span class="ch" style="--i: 4">i</span><span class="ch" style="--i: 5">v</span><span class="ch" style="--i: 6">e</span><span class="ch" style="--i: 7">r</span></span></h2>
-<p style="margin: 8px 0 0; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.3; letter-spacing: -0.015em; color: #b5b3ad; max-width: 26ch">Designed for the people who <span style="color: #eeeeec">sign off.</span></p>
-</div>
-<div style="flex: 1.25 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<dl style="margin: 0; display: flex; flex-direction: column; gap: 16px">
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">The problem</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Every coal shipment needs a permit. Permits took about 10 days on paper across three teams, and the regulations sat on an outside platform.</dd></div>
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">My part</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Designed the permit flow and the in-house compliance system that replaced the outside platform.</dd></div>
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">The decision that mattered</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Each obligation is assigned once, claimed with evidence and approved by an auditor, so nothing is signed off without proof.</dd></div>
-</dl>
-<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">10 → 3 days</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">to process a shipping permit</p>
-<p style="margin: 6px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #8a8880">Average cycle, before and after launch</p>
-</div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">350</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">monthly active users on BeReg</p>
-
-</div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">$62K</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">saved over 5 years by running compliance in house</p>
-
-</div></div>
-</div>
-</div>
-</div>
-</section><section id="film-04" data-key="f3" aria-labelledby="film-04-title" style="position: relative; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 10vw, 140px); padding-bottom: clamp(48px, 6vw, 80px)">
-<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 52px)">
-<div style="position: relative">
-<canvas data-glow="3" aria-hidden="true" style="position: absolute; left: -65%; top: -95%; width: 230%; height: 290%; pointer-events: none; mix-blend-mode: screen; z-index: 0"></canvas>
-<div style="position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000000">
-<video data-pv="3" muted src="assets/the-studio.mp4" poster="assets/the-studio.jpg" loop="true" playsinline="true" preload="metadata" aria-hidden="true" tabindex="-1" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
-<button type="button" data-open="3" aria-label="Play film 04, The Studio, 00:46, with sound" style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px; border: 0; background: none; cursor: pointer; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif">
-<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 8px 16px 8px 9px; border-radius: 999px; background: rgba(17, 17, 16, 0.84); color: #eeeeec; font-size: 14px; line-height: 20px; font-weight: 500">
-<span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: #eeeeec; padding-left: 2px; box-sizing: border-box"><svg aria-hidden="true" width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" fill="#111110"></path></svg></span>Play with sound<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">00:46</span>
-</span>
-</button>
-</div>
-</div>
-<div class="fade" style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 32px clamp(32px, 5vw, 80px); align-items: flex-start">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad"><span style="color: #3fb6b0; font-weight: 600">04</span> · Auto financing · Garasi dealer app</p>
-<h2 id="film-04-title" aria-label="The Studio" style="margin: 0; font-size: clamp(44px, 6vw, 88px); line-height: 0.98; font-weight: 400; letter-spacing: -0.05em; color: #eeeeec"><span class="w" aria-hidden="true"><span class="ch" style="--i: 0">T</span><span class="ch" style="--i: 1">h</span><span class="ch" style="--i: 2">e</span></span><span class="w" aria-hidden="true"><span class="ch" style="--i: 3">S</span><span class="ch" style="--i: 4">t</span><span class="ch" style="--i: 5">u</span><span class="ch" style="--i: 6">d</span><span class="ch" style="--i: 7">i</span><span class="ch" style="--i: 8">o</span></span></h2>
-<p style="margin: 8px 0 0; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.3; letter-spacing: -0.015em; color: #b5b3ad; max-width: 26ch">Designed to close <span style="color: #eeeeec">the deal.</span></p>
-</div>
-<div style="flex: 1.25 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<dl style="margin: 0; display: flex; flex-direction: column; gap: 16px">
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">The problem</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Every extra step slows a car loan down, and a dealer can lose the sale while the customer waits.</dd></div>
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">My part</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">Designed the dealer journey end to end and ran three rounds of testing with dealers.</dd></div>
-<div><dt style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">The decision that mattered</dt><dd style="margin: 4px 0 0; font-size: 16px; line-height: 24px; color: #eeeeec">The loan was designed as one journey, not a stack of forms, and redesigned after every round of dealer testing.</dd></div>
-</dl>
-<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">< 5 min</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">to approve a loan</p>
-
-</div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">+25%</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">growth in disbursement</p>
-
-</div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid #3b3a37; padding-top: 10px">
-<p style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #3fb6b0">0%</p>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: #eeeeec">non-performing loans</p>
-
-</div></div>
+<div style="flex: 1.3 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<dl style="margin: 0; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Problem</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Finance teams and mine planners won’t act on AI answers they can’t check.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">My role</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Led design for both products, from research to production code.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Key decision</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Every answer shows its sources and confidence. Rain forecasts are scored against real rainfall.</dd></div></dl>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">~252 hrs</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">of finance staff time saved per month</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">76–84%</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">rainfall accuracy, in mm</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">backtest range, 2024–25 data</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">+26 pts</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">higher rainfall accuracy</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">vs. the 2025 forecast in use</p></div></div>
 </div>
 </div>
 </div>
 </section>
-<section id="coal" data-key="coal" aria-labelledby="coal-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 128px); padding-bottom: clamp(72px, 9vw, 128px); border-top: 1px solid #2a2a28">
-<div class="fade" style="max-width: 1312px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px clamp(32px, 5vw, 80px)">
-<h2 id="coal-title" style="flex: 1 1 340px; margin: 0; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05; font-weight: 400; letter-spacing: -0.04em">Two of these films are about coal.</h2>
-<div style="flex: 1.25 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px; font-size: 18px; line-height: 28px; color: #b5b3ad">
-<p style="margin: 0">I won’t hide that. Coal mining is where I learned to design when safety is on the line, for shift supervisors, haul truck drivers and permit officers. The work I’m proudest of there keeps hazards in view and makes every safety step easy to follow.</p>
-<p style="margin: 0">It also showed me what I want to work on next: products that help Indonesian communities stay safe and steady when the ground, the sea or the market moves. That is why I’m building <span style="color: #eeeeec">Prime</span>, an independent design system for products that work on a basic phone, a weak signal and a busy shift.</p>
+<section id="film-02" data-key="f1" ref="{{ secRef.f1 }}" aria-labelledby="film-02-title" style="position: relative; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(64px, 9vw, 128px); padding-bottom: clamp(40px, 5vw, 72px)">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 48px)">
+<div style="position: relative">
+<canvas data-glow="true" ref="{{ cvRef1 }}" aria-hidden="true" style="position: absolute; left: -40%; top: -32%; width: 180%; height: 150%; pointer-events: none; mix-blend-mode: var(--glow-blend); z-index: 0"></canvas>
+<div style="position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000000">
+<video ref="{{ vidRef1 }}" src="assets/the-pit.mp4" poster="assets/the-pit.jpg" loop="true" playsinline="true" preload="metadata" aria-hidden="true" tabindex="-1" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
+<button type="button" onClick="{{ open1 }}" aria-label="Play film: One system to run a coal mine, 00:47, with sound" style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px; border: 0; background: none; cursor: pointer; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif">
+<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 8px 16px 8px 9px; border-radius: 999px; background: var(--pill-bg); color: var(--fg); font-size: 14px; line-height: 20px; font-weight: 500">
+<span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: var(--fg); padding-left: 2px; box-sizing: border-box"><svg aria-hidden="true" width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" style="fill: var(--bg)"></path></svg></span>Play film<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)">00:47</span>
+</span>
+</button>
+</div>
+</div>
+<div style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 28px clamp(32px, 5vw, 72px); align-items: flex-start; opacity: {{ rv.f1.op }}; transform: translateY({{ rv.f1.ty }}); transition: opacity 0.9s 0.2s, transform 1.1s 0.2s cubic-bezier(0.16, 1, 0.3, 1)">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)"><span style="color: var(--accent); font-weight: 600">02</span> · Mining operations · Maps, permits, GIS, fuel</p>
+<h2 id="film-02-title" aria-label="{{ t1.label }}" style="margin: 0; max-width: 14ch; font-size: clamp(36px, 4.6vw, 68px); line-height: 1; font-weight: 400; letter-spacing: -0.045em; color: var(--fg)">
+<sc-for list="{{ t1.words }}" as="w" hint-placeholder-count="4">
+<span aria-hidden="true" style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0.04em 0.03em 0.14em; margin: -0.04em 0.22em -0.14em -0.03em">
+<sc-for list="{{ w.chars }}" as="ch" hint-placeholder-count="5"><span style="{{ ch.style }}">{{ ch.c }}</span></sc-for>
+</span>
+</sc-for>
+</h2>
+</div>
+<div style="flex: 1.3 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<dl style="margin: 0; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Problem</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Permits, hazards and road reports lived on paper and four separate tools.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">My role</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Set one design language for four apps, shipped by four teams.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Key decision</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Shared components and status colours. Learn one app, read them all.</dd></div></dl>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">77%</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">faster haul road incident reporting, with real-time alerts</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">Days → hours</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">for road condition reports</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">drone imagery</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">4 apps</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">on one design language</p></div></div>
+</div>
 </div>
 </div>
 </section>
-<section id="about" aria-labelledby="about-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 128px); padding-bottom: clamp(72px, 9vw, 128px); border-top: 1px solid #2a2a28">
+<section id="film-03" data-key="f2" ref="{{ secRef.f2 }}" aria-labelledby="film-03-title" style="position: relative; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(64px, 9vw, 128px); padding-bottom: clamp(40px, 5vw, 72px)">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 48px)">
+<div style="position: relative">
+<canvas data-glow="true" ref="{{ cvRef2 }}" aria-hidden="true" style="position: absolute; left: -40%; top: -32%; width: 180%; height: 150%; pointer-events: none; mix-blend-mode: var(--glow-blend); z-index: 0"></canvas>
+<div style="position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000000">
+<video ref="{{ vidRef2 }}" src="assets/the-river.mp4" poster="assets/the-river.jpg" loop="true" playsinline="true" preload="metadata" aria-hidden="true" tabindex="-1" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
+<button type="button" onClick="{{ open2 }}" aria-label="Play film: Coal shipping permits in 3 days, 00:44, with sound" style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px; border: 0; background: none; cursor: pointer; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif">
+<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 8px 16px 8px 9px; border-radius: 999px; background: var(--pill-bg); color: var(--fg); font-size: 14px; line-height: 20px; font-weight: 500">
+<span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: var(--fg); padding-left: 2px; box-sizing: border-box"><svg aria-hidden="true" width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" style="fill: var(--bg)"></path></svg></span>Play film<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)">00:44</span>
+</span>
+</button>
+</div>
+</div>
+<div style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 28px clamp(32px, 5vw, 72px); align-items: flex-start; opacity: {{ rv.f2.op }}; transform: translateY({{ rv.f2.ty }}); transition: opacity 0.9s 0.2s, transform 1.1s 0.2s cubic-bezier(0.16, 1, 0.3, 1)">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)"><span style="color: var(--accent); font-weight: 600">03</span> · Mining compliance · Shipping permits, regulation tracking</p>
+<h2 id="film-03-title" aria-label="{{ t2.label }}" style="margin: 0; max-width: 14ch; font-size: clamp(36px, 4.6vw, 68px); line-height: 1; font-weight: 400; letter-spacing: -0.045em; color: var(--fg)">
+<sc-for list="{{ t2.words }}" as="w" hint-placeholder-count="4">
+<span aria-hidden="true" style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0.04em 0.03em 0.14em; margin: -0.04em 0.22em -0.14em -0.03em">
+<sc-for list="{{ w.chars }}" as="ch" hint-placeholder-count="5"><span style="{{ ch.style }}">{{ ch.c }}</span></sc-for>
+</span>
+</sc-for>
+</h2>
+</div>
+<div style="flex: 1.3 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<dl style="margin: 0; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Problem</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Every coal shipment needs a permit. On paper it took about 10 days and three teams.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">My role</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Designed the permit flow and an in-house compliance system.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Key decision</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Every obligation has one owner, evidence, and an auditor’s sign-off.</dd></div></dl>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">~10 → ~3 days</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">to process a shipping permit</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">before vs. after launch</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">350</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">monthly active users</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">$62K</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">saved over 5 years</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">compliance in house</p></div></div>
+</div>
+</div>
+</div>
+</section>
+<section id="film-04" data-key="f3" ref="{{ secRef.f3 }}" aria-labelledby="film-04-title" style="position: relative; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(64px, 9vw, 128px); padding-bottom: clamp(40px, 5vw, 72px)">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 48px)">
+<div style="position: relative">
+<canvas data-glow="true" ref="{{ cvRef3 }}" aria-hidden="true" style="position: absolute; left: -40%; top: -32%; width: 180%; height: 150%; pointer-events: none; mix-blend-mode: var(--glow-blend); z-index: 0"></canvas>
+<div style="position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000000">
+<video ref="{{ vidRef3 }}" src="assets/the-studio.mp4" poster="assets/the-studio.jpg" loop="true" playsinline="true" preload="metadata" aria-hidden="true" tabindex="-1" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
+<button type="button" onClick="{{ open3 }}" aria-label="Play film: Car loans approved at the dealer, 00:46, with sound" style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px; border: 0; background: none; cursor: pointer; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif">
+<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 8px 16px 8px 9px; border-radius: 999px; background: var(--pill-bg); color: var(--fg); font-size: 14px; line-height: 20px; font-weight: 500">
+<span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: var(--fg); padding-left: 2px; box-sizing: border-box"><svg aria-hidden="true" width="10" height="12" viewBox="0 0 10 12"><path d="M1 1l8 5-8 5z" style="fill: var(--bg)"></path></svg></span>Play film<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)">00:46</span>
+</span>
+</button>
+</div>
+</div>
+<div style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 28px clamp(32px, 5vw, 72px); align-items: flex-start; opacity: {{ rv.f3.op }}; transform: translateY({{ rv.f3.ty }}); transition: opacity 0.9s 0.2s, transform 1.1s 0.2s cubic-bezier(0.16, 1, 0.3, 1)">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)"><span style="color: var(--accent); font-weight: 600">04</span> · Auto financing · Garasi dealer app</p>
+<h2 id="film-04-title" aria-label="{{ t3.label }}" style="margin: 0; max-width: 14ch; font-size: clamp(36px, 4.6vw, 68px); line-height: 1; font-weight: 400; letter-spacing: -0.045em; color: var(--fg)">
+<sc-for list="{{ t3.words }}" as="w" hint-placeholder-count="4">
+<span aria-hidden="true" style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0.04em 0.03em 0.14em; margin: -0.04em 0.22em -0.14em -0.03em">
+<sc-for list="{{ w.chars }}" as="ch" hint-placeholder-count="5"><span style="{{ ch.style }}">{{ ch.c }}</span></sc-for>
+</span>
+</sc-for>
+</h2>
+</div>
+<div style="flex: 1.3 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<dl style="margin: 0; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Problem</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Every extra step in a car loan risks losing the sale at the dealer.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">My role</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Designed the dealer journey and ran three rounds of dealer testing.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Key decision</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">One flow: ID scan, e-KYC and e-signature while the customer waits.</dd></div></dl>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">&lt; 5 min</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">to approve a loan</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">+25%</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">disbursement growth</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">after launch</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">0%</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">non-performing loans</p></div></div>
+</div>
+</div>
+</div>
+</section>
+<section id="shipped" aria-labelledby="shipped-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 128px); padding-bottom: clamp(72px, 9vw, 128px); border-top: 1px solid var(--line)">
+<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(32px, 4vw, 48px)">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h2 id="shipped-title" style="margin: 0; font-size: clamp(44px, 6vw, 88px); line-height: 0.98; font-weight: 400; letter-spacing: -0.05em">More shipped work</h2>
+<p style="margin: 0; font-size: 18px; line-height: 28px; color: var(--muted)">Live products, 2015 to now.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; color: var(--fg)">S-Quantum Engine</span><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; font-weight: 400; color: var(--muted)">2022 – now</span></h3><ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px"><li style="display: flex; min-width: 0"><a class="ship" href="https://polaris-360.ai" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">Polaris</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">AI enterprise copilot, SQE Suite</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">polaris-360.ai<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li><li style="display: flex; min-width: 0"><a class="ship" href="https://play.google.com/store/apps/details?id=com.smmf.dealer" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">Garasi Dealer</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Car loan app for dealers, featured in film 04</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">Google Play<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li><li style="display: flex; min-width: 0"><a class="ship" href="https://sqe.co.id" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">SQE</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Company website</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">sqe.co.id<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li><li style="display: flex; min-width: 0"><a class="ship" href="https://frontiergroup.sg" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">Frontier Resources</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Corporate site for a Singapore group</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">frontiergroup.sg<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li><li style="display: flex; min-width: 0"><a class="ship" href="https://www.simasjiwa.co.id" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">Asuransi Simas Jiwa</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Life insurance website</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">simasjiwa.co.id<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li><li style="display: flex; min-width: 0"><a class="ship" href="https://apps.apple.com/app/id1573883011" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">MyPension</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Pension balance app, DPLK Simas Jiwa</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">App Store<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li></ul></div><div style="display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; color: var(--fg)">Banking</span><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; font-weight: 400; color: var(--muted)">2017 – 2022</span></h3><ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px"><li style="display: flex; min-width: 0"><a class="ship" href="https://www.ktaonline.com" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">KTA Online · OCBC</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Personal loan application. Launched end to end.</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">ktaonline.com<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li><li style="display: flex; min-width: 0"><a class="ship" href="https://play.google.com/store/apps/details?id=com.ocbcnisp.onemobileapp" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">OCBC mobile</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Mobile banking app</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">Google Play<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li><li style="display: flex; min-width: 0"><a class="ship" href="https://play.google.com/store/apps/details?id=com.simas.mobile.SimobiPlus" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">Simobi+ · Bank Sinarmas</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Mobile banking. Led the UX department.</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">Google Play<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li></ul></div><div style="display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; color: var(--fg)">Marketplaces</span><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; font-weight: 400; color: var(--muted)">2015 – 2017</span></h3><ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px"><li style="display: flex; min-width: 0"><a class="ship" href="https://www.ralali.com" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">Ralali.com</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">B2B marketplace. UI/UX lead.</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">ralali.com<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li><li style="display: flex; min-width: 0"><a class="ship" href="https://www.qerja.com" target="_blank" rel="noopener" style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--fg); text-decoration: none; transition: border-color 0.2s, background-color 0.2s"><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.015em">Qerja</span><span style="color: var(--muted); padding-top: 3px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></span></span><span style="font-size: 15px; line-height: 22px; color: var(--muted)">Jobs and company reviews. UI/UX designer.</span><span style="margin-top: auto; padding-top: 8px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent)">qerja.com<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></span></a></li></ul></div>
+</div>
+</section>
+<section id="coal" data-key="coal" ref="{{ secRef.coal }}" aria-labelledby="coal-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 120px); padding-bottom: clamp(72px, 9vw, 120px); border-top: 1px solid var(--line); background: var(--surface)">
+<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px clamp(32px, 5vw, 80px); opacity: {{ rv.coal.op }}; transform: translateY({{ rv.coal.ty }}); transition: opacity 0.9s, transform 1.1s cubic-bezier(0.16, 1, 0.3, 1)">
+<h2 id="coal-title" style="flex: 1 1 340px; margin: 0; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05; font-weight: 400; letter-spacing: -0.04em">Three of these four films involve coal.</h2>
+<p style="flex: 1.3 1 440px; min-width: 0; margin: 0; font-size: 18px; line-height: 28px; color: var(--muted)">That’s where I learned to design for work where a bad screen can hurt someone. Now I’m building <span style="color: var(--fg)">Prime</span>, a design system for products that keep Indonesian communities safe when the ground, the sea or the market moves.</p>
+</div>
+</section>
+<section id="about" aria-labelledby="about-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 128px); padding-bottom: clamp(72px, 9vw, 128px); border-top: 1px solid var(--line)">
 <div style="max-width: 1312px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px clamp(32px, 5vw, 80px)">
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 id="about-title" style="margin: 0; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05; font-weight: 400; letter-spacing: -0.04em">About</h2>
-<p style="margin: 0; font-size: 18px; line-height: 28px; color: #b5b3ad">I started in print in Singapore, moved into product design in Jakarta, and spent the last decade on products where the stakes are operational: loans, permits, safety and money. At SQE I brought AI into the design team’s daily work and set up a handoff from Figma straight to production React. Outside work, I’m building Prime with Claude Code as my coding partner: a design system that coding agents read and build from.</p>
-<a href="https://www.credly.com/badges/a6812cb3-4ea7-4d04-8253-3d67051f788a/public_url" target="_blank" rel="noopener" aria-label="Claude Certified Architect, Foundations, issued by Anthropic. Verify on Credly" style="display: flex; align-items: center; gap: 16px; max-width: 460px; box-sizing: border-box; margin-top: 8px; padding: 12px 18px 12px 12px; border: 1px solid #3b3a37; border-radius: 12px; background: #191918; color: #eeeeec; text-decoration: none">
-<img src="assets/claude-certified-architect.png" alt="" style="display: block; flex: 0 0 auto; width: 104px; height: 104px; object-fit: contain">
-<span style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
-<span style="font-size: 13px; line-height: 16px; font-weight: 500; color: #b5b3ad">Certified by Anthropic</span>
-<span style="font-size: 18px; line-height: 24px; font-weight: 600; color: #eeeeec">Claude Certified Architect, Foundations</span>
-<span style="margin-top: 4px; font-size: 14px; line-height: 20px; color: #3fb6b0; text-decoration: underline; text-underline-offset: 3px">Verify on Credly</span>
-</span>
-</a>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #b5b3ad">Petra Christian University, Surabaya</p>
+<p style="margin: 0; font-size: 18px; line-height: 28px; color: var(--muted)">Print designer in Singapore, then product design in Jakarta since 2015. At S-Quantum Engine I brought AI into the team’s daily work and built a Figma-to-React handoff.</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: var(--muted)">Petra Christian University, Surabaya</p>
 </div>
-<ul style="flex: 1.25 1 440px; min-width: 0; list-style: none; margin: 0; padding: 0; border-bottom: 1px solid #3b3a37"><li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; border-top: 1px solid #3b3a37"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">2022 – now</span><span style="flex: 1 1 360px; min-width: 0"><span style="display: block; font-size: 16px; line-height: 24px; font-weight: 500; color: #eeeeec">Head of UI/UX · S-Quantum Engine (SQE)</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 20px; color: #b5b3ad">Enterprise platforms for mining, finance and insurance. Discovery to production-ready code, and the design system they share.</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; border-top: 1px solid #3b3a37"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">2018 – 2022</span><span style="flex: 1 1 360px; min-width: 0"><span style="display: block; font-size: 16px; line-height: 24px; font-weight: 500; color: #eeeeec">CX Specialist · Bank OCBC NISP</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 20px; color: #b5b3ad">Launched the KTA unsecured lending platform end to end, inside banking regulation.</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; border-top: 1px solid #3b3a37"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">2017 – 2018</span><span style="flex: 1 1 360px; min-width: 0"><span style="display: block; font-size: 16px; line-height: 24px; font-weight: 500; color: #eeeeec">UI/UX Department Head · PT Bank Sinarmas</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 20px; color: #b5b3ad">Led the UX department and the Simobi+ mobile banking app.</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; border-top: 1px solid #3b3a37"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">2016 – 2017</span><span style="flex: 1 1 360px; min-width: 0"><span style="display: block; font-size: 16px; line-height: 24px; font-weight: 500; color: #eeeeec">UI/UX Lead · Ralali.com</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 20px; color: #b5b3ad">Prototypes validated with usability tests and analytics.</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; border-top: 1px solid #3b3a37"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">2015 – 2016</span><span style="flex: 1 1 360px; min-width: 0"><span style="display: block; font-size: 16px; line-height: 24px; font-weight: 500; color: #eeeeec">UI/UX Designer · Qerja</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 20px; color: #b5b3ad">Visual and interaction design across web and mobile.</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; border-top: 1px solid #3b3a37"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad">2008 – 2012</span><span style="flex: 1 1 360px; min-width: 0"><span style="display: block; font-size: 16px; line-height: 24px; font-weight: 500; color: #eeeeec">Designer · Isobar and Ngaiheng, Singapore</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 20px; color: #b5b3ad">Print, digital and advertising design. Where I learned craft.</span></span></li></ul>
+<ul style="flex: 1.3 1 440px; min-width: 0; list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line-strong)"><li style="display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 14px 0; border-top: 1px solid var(--line-strong)"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 24px; color: var(--muted)">2022 – now</span><span style="flex: 1 1 300px; min-width: 0; font-size: 16px; line-height: 24px; color: var(--fg)"><span style="font-weight: 500">Head of UI/UX</span><span style="color: var(--muted)"> · S-Quantum Engine (SQE)</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 14px 0; border-top: 1px solid var(--line-strong)"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 24px; color: var(--muted)">2018 – 2022</span><span style="flex: 1 1 300px; min-width: 0; font-size: 16px; line-height: 24px; color: var(--fg)"><span style="font-weight: 500">CX Specialist</span><span style="color: var(--muted)"> · Bank OCBC NISP</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 14px 0; border-top: 1px solid var(--line-strong)"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 24px; color: var(--muted)">2017 – 2018</span><span style="flex: 1 1 300px; min-width: 0; font-size: 16px; line-height: 24px; color: var(--fg)"><span style="font-weight: 500">UI/UX Department Head</span><span style="color: var(--muted)"> · PT Bank Sinarmas</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 14px 0; border-top: 1px solid var(--line-strong)"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 24px; color: var(--muted)">2016 – 2017</span><span style="flex: 1 1 300px; min-width: 0; font-size: 16px; line-height: 24px; color: var(--fg)"><span style="font-weight: 500">UI/UX Lead</span><span style="color: var(--muted)"> · Ralali.com</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 14px 0; border-top: 1px solid var(--line-strong)"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 24px; color: var(--muted)">2015 – 2016</span><span style="flex: 1 1 300px; min-width: 0; font-size: 16px; line-height: 24px; color: var(--fg)"><span style="font-weight: 500">UI/UX Designer</span><span style="color: var(--muted)"> · Qerja</span></span></li><li style="display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 14px 0; border-top: 1px solid var(--line-strong)"><span style="flex: 0 0 120px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 24px; color: var(--muted)">2008 – 2012</span><span style="flex: 1 1 300px; min-width: 0; font-size: 16px; line-height: 24px; color: var(--fg)"><span style="font-weight: 500">Designer</span><span style="color: var(--muted)"> · Isobar and Ngaiheng, Singapore</span></span></li></ul>
 </div>
 </section>
-<section id="contact" aria-labelledby="contact-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 128px); padding-bottom: clamp(72px, 9vw, 128px); border-top: 1px solid #2a2a28">
-<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
-<h2 id="contact-title" style="margin: 0; max-width: 18ch; font-size: clamp(40px, 5.6vw, 80px); line-height: 1; font-weight: 400; letter-spacing: -0.05em">Have a product that has to work when it counts? Let’s talk.</h2>
+<section id="contact" aria-labelledby="contact-title" style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: clamp(72px, 9vw, 128px); padding-bottom: clamp(72px, 9vw, 128px); border-top: 1px solid var(--line)">
+<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<h2 id="contact-title" style="margin: 0; font-size: clamp(48px, 7vw, 104px); line-height: 1; font-weight: 400; letter-spacing: -0.055em">Let’s talk.</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="mailto:primawijayas@gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; background: #eeeeec; color: #111110; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none">primawijayas@gmail.com</a>
-<a href="https://linkedin.com/in/primaws" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; border: 1px solid #3b3a37; color: #eeeeec; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none">linkedin.com/in/primaws</a>
+<a href="mailto:primawijayas@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; border-radius: 999px; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none; padding: 0 20px 0 22px; background: var(--fg); color: var(--bg)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>Email me</a>
+<a href="https://linkedin.com/in/primaws" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; border-radius: 999px; font-size: 16px; line-height: 24px; font-weight: 500; text-decoration: none; padding: 0 18px 0 20px; border: 1px solid var(--line-strong); color: var(--fg)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-4a2 2 0 0 1 4 0v4"></path><path d="M12 10v7"></path></svg>LinkedIn<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></a>
 </div>
+<dl style="margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 20px clamp(24px, 3vw, 48px)"><div style="flex: 1 1 240px; min-width: 0; display: flex; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line-strong)"><span style="color: var(--muted); padding-top: 2px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></span><div style="min-width: 0"><dt style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)">Email</dt><dd style="margin: 2px 0 0; font-size: 16px; line-height: 24px; color: var(--fg); overflow-wrap: anywhere"><a href="mailto:primawijayas@gmail.com" style="color: var(--fg); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px">primawijayas@gmail.com</a></dd></div></div><div style="flex: 1 1 240px; min-width: 0; display: flex; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line-strong)"><span style="color: var(--muted); padding-top: 2px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-4a2 2 0 0 1 4 0v4"></path><path d="M12 10v7"></path></svg></span><div style="min-width: 0"><dt style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)">LinkedIn</dt><dd style="margin: 2px 0 0; font-size: 16px; line-height: 24px; color: var(--fg); overflow-wrap: anywhere"><a href="https://linkedin.com/in/primaws" target="_blank" rel="noopener" style="color: var(--fg); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px">linkedin.com/in/primaws<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (opens in a new tab)</span></a></dd></div></div><div style="flex: 1 1 240px; min-width: 0; display: flex; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line-strong)"><span style="color: var(--muted); padding-top: 2px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><div style="min-width: 0"><dt style="margin: 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)">Based in</dt><dd style="margin: 2px 0 0; font-size: 16px; line-height: 24px; color: var(--fg); overflow-wrap: anywhere">Tangerang, Indonesia · UTC+7</dd></div></div></dl>
 </div>
 </section>
 </main>
-<footer style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: 24px; padding-bottom: 32px; border-top: 1px solid #2a2a28">
-<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad"><span>© 2026 Prima Wijaya Siswanto</span><span>Work shown was led at S-Quantum Engine. Client names withheld.</span></div>
+<footer style="padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: 24px; padding-bottom: 32px; border-top: 1px solid var(--line)">
+<div style="max-width: 1312px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted)"><span>© 2026 Prima Wijaya Siswanto</span><span>Client names withheld. Products belong to their owners.</span></div>
 </footer>
-<div id="th" role="dialog" aria-modal="true" aria-labelledby="th-title" hidden style="position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 16px; background: rgba(17, 17, 16, 0.94); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px)">
-<div id="th-stage" style="width: min(100%, 1600px, calc((100vh - 150px) * 16 / 9)); display: flex; flex-direction: column; gap: 12px">
+<sc-if value="{{ thOpen }}" hint-placeholder-val="{{ false }}">
+<div class="th-dark" role="dialog" aria-modal="true" aria-label="{{ th.label }}" onClick="{{ onBackdrop }}" onKeyDown="{{ onThKey }}" style="position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 16px; background: rgba(17, 17, 16, 0.95); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); color: var(--fg); animation: thFade 0.35s ease-out">
+<div ref="{{ stageRef }}" style="width: min(100%, 1600px, calc((100vh - 150px) * 16 / 9)); display: flex; flex-direction: column; gap: 12px; animation: thRise 0.6s cubic-bezier(0.16, 1, 0.3, 1)">
 <div style="display: flex; align-items: center; gap: 12px">
-<p id="th-title" style="flex: 1 1 auto; min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 18px; line-height: 24px; font-weight: 500; letter-spacing: -0.02em"><span id="th-n" style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #3fb6b0; margin-right: 10px"></span><span id="th-name"></span></p>
-<button type="button" id="th-close" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1px solid #3b3a37; background: #191918; color: #eeeeec; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer">Close</button>
+<p style="flex: 1 1 auto; min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 18px; line-height: 24px; font-weight: 500; letter-spacing: -0.02em"><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--accent); margin-right: 10px">{{ th.n }}</span>{{ th.title }}</p>
+<button type="button" ref="{{ closeRef }}" onClick="{{ closeTh }}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer">Close</button>
 </div>
-<div id="th-screen" style="position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000000">
-<video id="th-video" playsinline preload="auto" style="display: block; width: 100%; height: 100%; object-fit: contain; background: #000000; cursor: pointer"></video>
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000000; box-shadow: 0 0 160px -10px {{ th.halo }}">
+<video ref="{{ thvRef }}" src="{{ th.video }}" poster="{{ th.poster }}" playsinline="true" onClick="{{ toggle }}" onPlay="{{ onVPlay }}" onPause="{{ onVPause }}" onEnded="{{ onVEnded }}" onTimeUpdate="{{ onVTime }}" onLoadedMetadata="{{ onVTime }}" onVolumeChange="{{ onVVol }}" style="display: block; width: 100%; height: 100%; object-fit: contain; background: #000000; cursor: pointer"></video>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
-<button type="button" id="th-toggle" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1px solid #3b3a37; background: #191918; color: #eeeeec; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer; min-width: 84px">Pause</button>
-<input type="range" id="th-seek" min="0" max="1000" step="1" value="0" aria-label="Seek" style="flex: 1 1 200px; min-width: 0; height: 44px; margin: 0; accent-color: #eeeeec; cursor: pointer">
-<span id="th-time" style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: #b5b3ad; font-variant-numeric: tabular-nums; min-width: 104px; text-align: right">00:00 / 00:00</span>
-<button type="button" id="th-mute" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1px solid #3b3a37; background: #191918; color: #eeeeec; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer">Mute</button>
-<button type="button" id="th-full" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1px solid #3b3a37; background: #191918; color: #eeeeec; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer">Fullscreen</button>
+<button type="button" onClick="{{ toggle }}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer; min-width: 84px">{{ toggleLabel }}</button>
+<input type="range" min="0" max="1000" step="1" value="{{ seekVal }}" onChange="{{ onSeek }}" aria-label="Seek" style="flex: 1 1 200px; min-width: 0; height: 44px; margin: 0; accent-color: #eeeeec; cursor: pointer">
+<span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 13px; line-height: 20px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 104px; text-align: right">{{ timeLabel }}</span>
+<button type="button" onClick="{{ toggleMute }}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer">{{ muteLabel }}</button>
+<button type="button" onClick="{{ fullscreen }}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer">Fullscreen</button>
 </div>
 </div>
 </div>
+</sc-if>
 </div>
+</template>
 <script>
-(function(){
-"use strict";
-const FILMS = [{"n": "01", "title": "The Glass Box", "dur": "00:48", "video": "assets/glass-box.mp4", "poster": "assets/glass-box.jpg", "tint": "#4bc8d4"}, {"n": "02", "title": "The Pit", "dur": "00:47", "video": "assets/the-pit.mp4", "poster": "assets/the-pit.jpg", "tint": "#dd8975"}, {"n": "03", "title": "The River", "dur": "00:44", "video": "assets/the-river.mp4", "poster": "assets/the-river.jpg", "tint": "#888fcf"}, {"n": "04", "title": "The Studio", "dur": "00:46", "video": "assets/the-studio.mp4", "poster": "assets/the-studio.jpg", "tint": "#c2384f"}];
-const TITLES = ["The Glass Box", "The Pit", "The River", "The Studio"];
-const HERO = 'I design products people trust when it counts.';
-const CYCLE = ["for answers people can act on.", "for the people who run the pit.", "for the people who sign off.", "to close the deal."];
-const NOISE = 'float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),f.x),mix(hash(i+vec2(0.,1.)),hash(i+vec2(1.,1.)),f.x),f.y);}float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*noise(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return s;}';
+/* dc-lite: a tiny runtime for the "Designed For" component outside the design canvas.
+   Supports {{ path }} holes in attributes and text, ref, on* events, <sc-for list as> and <sc-if value>. */
+(function () {
+  var HOLE = /\{\{\s*([^}]+?)\s*\}\}/;
+  var HOLES = /\{\{\s*([^}]+?)\s*\}\}/g;
+
+  function lookup(scope, path) {
+    path = path.trim();
+    if (path === 'false') return false;
+    if (path === 'true') return true;
+    if (/^-?\d+(\.\d+)?$/.test(path)) return +path;
+    var parts = path.split('.'), s = scope;
+    while (s && !(parts[0] in s.vars)) s = s.parent;
+    var v = s ? s.vars[parts[0]] : undefined;
+    for (var i = 1; i < parts.length && v != null; i++) v = v[parts[i]];
+    return v;
+  }
+  function interp(str, scope) {
+    var m = str.match(/^\{\{\s*([^}]+?)\s*\}\}$/);
+    if (m) return lookup(scope, m[1]);
+    return str.replace(HOLES, function (_, p) { var v = lookup(scope, p); return v == null ? '' : String(v); });
+  }
+
+  function Block(scope) { this.scope = scope; this.binds = []; this.kids = []; this.refs = []; }
+  Block.prototype.update = function () {
+    for (var i = 0; i < this.binds.length; i++) this.binds[i]();
+    for (var j = 0; j < this.kids.length; j++) this.kids[j].update();
+  };
+  Block.prototype.release = function () {
+    this.refs.forEach(function (r) { var f = lookup(r.scope, r.expr); if (typeof f === 'function') f(null); });
+    this.kids.forEach(function (k) { if (k.release) k.release(); });
+  };
+
+  function removeBetween(a, b) { while (a.nextSibling && a.nextSibling !== b) a.parentNode.removeChild(a.nextSibling); }
+
+  function ForBlock(src, parent) {
+    this.src = src; this.parent = parent; this.items = [];
+    this.listExpr = src.getAttribute('list').replace(/^\{\{\s*|\s*\}\}$/g, '');
+    this.as = src.getAttribute('as');
+    this.start = document.createComment('for'); this.end = document.createComment('/for');
+  }
+  ForBlock.prototype.update = function () {
+    var list = lookup(this.parent.scope, this.listExpr) || [], self = this;
+    if (list.length !== this.items.length) {
+      this.items.forEach(function (b) { b.release(); });
+      removeBetween(this.start, this.end);
+      this.items = list.map(function (it) {
+        var vars = {}; vars[self.as] = it;
+        var b = new Block({ vars: vars, parent: self.parent.scope });
+        var frag = document.createDocumentFragment();
+        renderChildren(self.src, frag, b);
+        b.update();
+        self.end.parentNode.insertBefore(frag, self.end);
+        return b;
+      });
+    } else {
+      list.forEach(function (it, i) { self.items[i].scope.vars[self.as] = it; self.items[i].update(); });
+    }
+  };
+  ForBlock.prototype.release = function () { this.items.forEach(function (b) { b.release(); }); };
+
+  function IfBlock(src, parent) {
+    this.src = src; this.parent = parent; this.inner = null;
+    this.expr = src.getAttribute('value').replace(/^\{\{\s*|\s*\}\}$/g, '');
+    this.start = document.createComment('if'); this.end = document.createComment('/if');
+  }
+  IfBlock.prototype.update = function () {
+    var on = !!lookup(this.parent.scope, this.expr);
+    if (on && !this.inner) {
+      var b = new Block({ vars: {}, parent: this.parent.scope }), frag = document.createDocumentFragment();
+      renderChildren(this.src, frag, b);
+      b.update();
+      this.end.parentNode.insertBefore(frag, this.end);
+      this.inner = b;
+    } else if (!on && this.inner) {
+      this.inner.release(); this.inner = null; removeBetween(this.start, this.end);
+    } else if (this.inner) this.inner.update();
+  };
+  IfBlock.prototype.release = function () { if (this.inner) this.inner.release(); };
+
+  function renderChildren(src, dst, block) {
+    var kids = src.content ? src.content.childNodes : src.childNodes;
+    for (var i = 0; i < kids.length; i++) renderNode(kids[i], dst, block);
+  }
+
+  function renderNode(n, dst, block) {
+    if (n.nodeType === 3) {
+      var raw = n.data;
+      if (/^\s*$/.test(raw) && raw.indexOf('\n') >= 0) return; /* JSX-style: drop whitespace-only lines */
+      if (HOLE.test(raw)) {
+        var t = document.createTextNode('');
+        block.binds.push(function () { var v = interp(raw, block.scope); t.data = v == null ? '' : String(v); });
+        dst.appendChild(t);
+      } else dst.appendChild(document.createTextNode(raw));
+      return;
+    }
+    if (n.nodeType !== 1) return;
+    var tag = n.localName;
+    if (tag === 'sc-for' || tag === 'sc-if') {
+      var kb = tag === 'sc-for' ? new ForBlock(n, block) : new IfBlock(n, block);
+      dst.appendChild(kb.start); dst.appendChild(kb.end);
+      block.kids.push(kb);
+      return;
+    }
+    var el = n.namespaceURI && n.namespaceURI !== 'http://www.w3.org/1999/xhtml'
+      ? document.createElementNS(n.namespaceURI, tag) : document.createElement(tag);
+    var refExpr = null;
+    for (var a = 0; a < n.attributes.length; a++) {
+      (function (attr) {
+        var name = attr.name, val = attr.value;
+        if (name === 'ref') { refExpr = val.replace(/^\{\{\s*|\s*\}\}$/g, ''); return; }
+        if (name.indexOf('on') === 0 && HOLE.test(val)) {
+          var expr = val.replace(/^\{\{\s*|\s*\}\}$/g, '');
+          var ev = name.slice(2);
+          if (ev === 'change' && tag === 'input') ev = 'input';
+          el.addEventListener(ev, function (e) { var f = lookup(block.scope, expr); if (typeof f === 'function') f(e); });
+          return;
+        }
+        if (HOLE.test(val)) {
+          block.binds.push(function () {
+            var v = interp(val, block.scope);
+            if (name === 'value' && 'value' in el) { if (String(el.value) !== String(v)) el.value = v; return; }
+            if (v === false || v == null) el.removeAttribute(name); else el.setAttribute(name, v);
+          });
+          return;
+        }
+        if (attr.namespaceURI) el.setAttributeNS(attr.namespaceURI, name, val); else el.setAttribute(name, val);
+      })(n.attributes[a]);
+    }
+    renderChildren(n, el, block);
+    dst.appendChild(el);
+    if (refExpr) {
+      block.refs.push({ scope: block.scope, expr: refExpr });
+      var f = lookup(block.scope, refExpr); if (typeof f === 'function') f(el);
+    }
+  }
+
+  window.DCLogic = function DCLogic(props) { this.props = props || {}; this.state = {}; };
+  window.DCLogic.prototype.setState = function (patch) {
+    var self = this;
+    if (!this.__pending) { this.__pending = { prevState: this.state }; }
+    this.state = Object.assign({}, this.state, typeof patch === 'function' ? patch(this.state) : patch);
+    if (!this.__mounted) return;
+    if (!this.__queued) {
+      this.__queued = true;
+      Promise.resolve().then(function () {
+        self.__queued = false;
+        var prev = self.__pending.prevState; self.__pending = null;
+        self.__root.scope.vars = self.renderVals();
+        self.__root.update();
+        if (self.componentDidUpdate) self.componentDidUpdate(self.props, prev);
+      });
+    }
+  };
+
+  window.dcMount = function (Comp, tpl, host, props) {
+    var comp = new Comp(props);
+    var root = new Block({ vars: comp.renderVals(), parent: null });
+    comp.__root = root;
+    var frag = document.createDocumentFragment();
+    renderChildren(tpl, frag, root);
+    root.update();
+    host.appendChild(frag);
+    comp.__pending = null;
+    comp.__mounted = true;
+    if (comp.componentDidMount) comp.componentDidMount();
+    return comp;
+  };
+})();
+
+</script>
+<script>
+const FILMS = [{"n": "01", "title": "AI answers you can check", "dur": "00:48", "video": "assets/ai-products-film.mp4", "poster": "assets/ai-products-poster.jpg", "tint": "#4bc8d4"}, {"n": "02", "title": "One system to run a coal mine", "dur": "00:47", "video": "assets/the-pit.mp4", "poster": "assets/the-pit.jpg", "tint": "#dd8975"}, {"n": "03", "title": "Coal shipping permits in 3 days", "dur": "00:44", "video": "assets/the-river.mp4", "poster": "assets/the-river.jpg", "tint": "#888fcf"}, {"n": "04", "title": "Car loans approved at the dealer", "dur": "00:46", "video": "assets/the-studio.mp4", "poster": "assets/the-studio.jpg", "tint": "#c2384f"}];
+const HERO = 'I design for the real world, not the demo.';
+
+/* ---------- hero: 3D point field that morphs mine -> water -> market ---------- */
+const PTS_V = [
+  'attribute vec2 aG;',
+  'uniform float uT,uM,uAsp,uPx,uDark;uniform vec2 uMouse,uShift;uniform vec3 uFg,uAcc;',
+  'varying vec4 vC;',
+  'float h21(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}',
+  'float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1.,0.)),f.x),mix(h21(i+vec2(0.,1.)),h21(i+vec2(1.,1.)),f.x),f.y);}',
+  'float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*n2(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return s;}',
+  /* open-pit mine: terraced benches cut into rolling ground */
+  'float ground(vec2 p){vec2 q=p*vec2(1.,1.3)-vec2(.12,-.05);float r=length(q);',
+  ' float pit=-(1.-smoothstep(0.,.78,r))*.62;float bench=floor(pit*10.)/10.;',
+  ' float hills=(fbm(p*2.3+3.1)-.45)*.42*smoothstep(.55,1.2,r);return mix(pit,bench,.9)+hills;}',
+  /* water: layered swell */
+  'float sea(vec2 p,float t){return .075*sin(p.x*5.5+t*1.1)+.05*sin(p.y*8.-t*1.5+p.x*2.)+.035*sin((p.x+p.y)*12.+t*2.)+.05*(fbm(p*2.5+vec2(t*.15,0.))-.5);}',
+  /* market: a rising line chart extruded into a ridge over a flat floor */
+  'float market(vec2 p,float t){float x=p.x*2.6+t*.12;float line=(fbm(vec2(x,4.2))-.5)*.75+p.x*.2+.05;',
+  ' float d=p.y-.05;float ridge=exp(-d*d*42.);return line*ridge-.03*(1.-ridge);}',
+  'void main(){vec2 p=aG;float m=uM;',
+  ' float a=smoothstep(0.,1.,m),b=smoothstep(1.,2.,m);',
+  ' float h=mix(mix(ground(p),sea(p,uT),a),market(p,uT),b);',
+  ' float jit=abs(sin(m*3.14159));float rnd=h21(aG*91.7);',
+  ' h+=(rnd-.5)*.16*jit;',
+  ' vec3 w=vec3(p.x*1.75+(h21(aG*13.1)-.5)*.05*jit,h,p.y*1.2);',
+  ' float yaw=-.42+uMouse.x*.14+sin(uT*.07)*.08+m*.2;float pit=.62+uMouse.y*.05-m*.04;',
+  ' float cy=cos(yaw),sy=sin(yaw);w.xz=vec2(cy*w.x-sy*w.z,sy*w.x+cy*w.z);',
+  ' float cp=cos(pit),sp=sin(pit);w.yz=vec2(cp*w.y-sp*w.z,sp*w.y+cp*w.z);',
+  ' float z=2.75-w.z;float f=1.55;',
+  ' gl_Position=vec4((w.x*f/uAsp)+uShift.x*z,w.y*f+uShift.y*z,0.,z);',
+  ' float fog=1.-smoothstep(2.1,4.4,z);vec2 e=1.-smoothstep(.72,1.,abs(aG));float edge=e.x*e.y;',
+  ' float hi=clamp(h*2.4+.55,0.,1.);float spark=step(.985,rnd);',
+  ' vec3 col=mix(uFg,uAcc,clamp(hi*.85+spark+b*.25*exp(-(p.y-.05)*(p.y-.05)*42.),0.,1.));',
+  ' float al=(mix(.5,.85,uDark)+spark*.3)*fog*edge;',
+  ' gl_PointSize=max(1.,uPx*(1.+spark*1.2)*(2.2/z));',
+  ' vC=vec4(col,al);}'
+].join('\n');
+const PTS_F = 'precision mediump float;varying vec4 vC;void main(){vec2 d=gl_PointCoord-.5;float r=dot(d,d);if(r>.25)discard;float a=vC.a*(1.-smoothstep(.12,.25,r));gl_FragColor=vec4(vC.rgb*a,a);}';
+
+/* ---------- film glows: breathing dot grid around each video ---------- */
 const VERT = 'attribute vec2 aPos;varying vec2 vUv;void main(){vUv=aPos*.5+.5;gl_Position=vec4(aPos,0.,1.);}';
-const FLOOR_F = '#extension GL_OES_standard_derivatives : enable\nprecision highp float;varying vec2 vUv;uniform vec2 uRes;uniform float uTime,uScroll;uniform vec2 uMouse;uniform vec3 uBg,uBg2,uLine,uA,uB;' + NOISE +
- 'void main(){vec2 uv=vUv;float asp=uRes.x/uRes.y;vec2 p=(uv-.5)*vec2(asp,1.);' +
- 'float hz=-.06-uMouse.y*.012;vec3 col=mix(uBg2,uBg,smoothstep(-.5,.45,p.y));' +
- 'vec2 q=p*1.15;q.x+=uTime*.018;float w1=fbm(q*1.3+vec2(0.,uTime*.045));float w2=fbm(q*2.1-vec2(uTime*.035,uScroll*.0005)+w1*1.6);' +
- 'float band=smoothstep(.34,0.,abs(p.y-.1-(w2-.5)*.55+p.x*.09));col=mix(col,mix(uA,uB,smoothstep(.3,.7,w2)),clamp(band*.6*(.55+.45*w1),0.,1.)*.1);' +
- 'float d=hz-p.y;' +
- 'if(d>0.){float z=.28/d;vec2 g=vec2((p.x+uMouse.x*.015)*z*2.4,z*2.4+uScroll*.0032+uTime*.025);vec2 fw=fwidth(g);vec2 f=abs(fract(g)-.5);' +
- 'vec2 l=1.-smoothstep(vec2(0.),fw*1.5,f);float line=max(l.x,l.y)*(1.-smoothstep(.15,.55,max(fw.x,fw.y)));' +
- 'col=mix(col,uLine,line*smoothstep(0.,.16,d)*.6);' +
- 'float pool=exp(-length(vec2((p.x-uMouse.x*.45*asp)*.8,d*2.4-.45))*2.6);col=mix(col,mix(uA,uB,.35),pool*.22);}' +
- 'col=mix(col,mix(uBg,uA,.08),exp(-abs(d)*16.)*.5);' +
- 'col*=1.-dot(p,p)*.3;col+=(hash(gl_FragCoord.xy+fract(uTime))-.5)*.02;' +
- 'float fade=smoothstep(0.,.18,uv.y)*smoothstep(1.,.82,uv.y);col=mix(uBg,col,fade);gl_FragColor=vec4(col,1.);}';
-const GLOW_F = 'precision highp float;varying vec2 vUv;uniform vec2 uCanvas;uniform vec4 uRect;uniform float uI,uTime,uPitch,uScale;uniform vec3 uTint;' +
+const GLOW_F = 'precision mediump float;varying vec2 vUv;uniform vec2 uCanvas;uniform vec4 uRect;uniform float uI,uTime,uPitch,uScale,uLight;uniform vec3 uTint;' +
  'float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}' +
  'void main(){vec2 px=vec2(vUv.x,1.-vUv.y)*uCanvas;vec2 cell=floor(px/uPitch);vec2 ctr=(cell+.5)*uPitch;' +
  'vec2 q=abs(ctr-(uRect.xy+uRect.zw*.5))-uRect.zw*.5;float d=length(max(q,0.));' +
- 'if(max(q.x,q.y)<-uPitch*.5){gl_FragColor=vec4(0.,0.,0.,1.);return;}' +
- 'float fall=exp(-d/(uRect.w*.34));' +
- 'float wave=.5+.5*sin(uTime*1.25-d*.011);float breath=.78+.22*sin(uTime*.8);' +
- 'float tw=.85+.15*sin(uTime*1.7+hash(cell)*6.2832);' +
- 'float b=clamp(wave*breath*tw,0.,1.);' +
- 'float r=uPitch*(.07+.2*fall*(.35+.65*b));float aa=.9/uScale;' +
+ 'if(max(q.x,q.y)<-uPitch*.5){gl_FragColor=vec4(vec3(uLight),1.);return;}' +
+ 'float fall=exp(-d/(uRect.w*.22));' +
+ 'float wave=.5+.5*sin(uTime*1.1-d*.011);float breath=.8+.2*sin(uTime*.7);' +
+ 'float b=clamp(wave*breath,0.,1.);' +
+ 'float r=uPitch*(.05+.13*fall*(.35+.65*b));float aa=.9/uScale;' +
  'float dm=1.-smoothstep(r-aa,r+aa,length(px-ctr));' +
- 'vec2 e=smoothstep(0.,.16,vUv)*smoothstep(0.,.16,1.-vUv);' +
- 'float a=dm*(.18+.82*fall*(.4+.6*b))*uI*e.x*e.y;' +
- 'gl_FragColor=vec4(uTint*a,1.);}';
+ 'vec2 e=smoothstep(0.,.22,vUv)*smoothstep(0.,.22,1.-vUv);' +
+ 'float a=clamp(dm*fall*(.4+.6*b)*uI*e.x*e.y,0.,1.);' +
+ 'vec3 dk=uTint*a;vec3 lt=1.-a*.7*(1.-uTint*.5);' +
+ 'gl_FragColor=vec4(clamp(mix(dk,lt,uLight),0.,1.),1.);}';
 
 function sstep(a, b, x) { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); }
 function fmt(s) { s = Math.max(0, Math.round(s || 0)); return ('0' + Math.floor(s / 60)).slice(-2) + ':' + ('0' + (s % 60)).slice(-2); }
-function hex(h) { return [parseInt(h.slice(1, 3), 16) / 255, parseInt(h.slice(3, 5), 16) / 255, parseInt(h.slice(5, 7), 16) / 255]; }
+function hex(h) { h = (h || '#000000').trim(); return [parseInt(h.slice(1, 3), 16) / 255, parseInt(h.slice(3, 5), 16) / 255, parseInt(h.slice(5, 7), 16) / 255]; }
 function split(text) { let k = 0; return text.split(' ').map(function (w) { return Array.from(w).map(function (c) { return { c: c, i: k++ }; }); }); }
 const SPLIT_HERO = split(HERO);
-const SPLIT_TITLES = TITLES.map(split);
+const SPLIT_TITLES = FILMS.map(function (f) { return split(f.title); });
 
-function makeProgram(gl, frag) {
+function compile(gl, vs, fs) {
   function sh(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; }
-  const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, VERT)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, frag)); gl.linkProgram(p);
+  const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p);
   if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error('link');
   gl.useProgram(p);
-  const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
-  const loc = gl.getAttribLocation(p, 'aPos'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
   const u = {}; const n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS);
   for (let i = 0; i < n; i++) { const info = gl.getActiveUniform(p, i); u[info.name] = gl.getUniformLocation(p, info.name); }
-  return u;
+  return { p: p, u: u };
 }
 
-
-var $ = function (s, c) { return (c || document).querySelector(s); };
-var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
-var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (reduce) document.documentElement.classList.add('no-motion');
-
-/* ---------- reveal on enter ---------- */
-var keyed = $$('[data-key]');
-if (reduce || !('IntersectionObserver' in window)) {
-  keyed.forEach(function (el) { el.classList.add('in'); });
-} else {
-  var io = new IntersectionObserver(function (es) {
-    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { rootMargin: '0px 0px -10% 0px' });
-  keyed.forEach(function (el) { io.observe(el); });
-}
-
-/* ---------- cycling line ---------- */
-var cys = $$('.cy'), cyc = 0;
-if (!reduce && cys.length) setInterval(function () {
-  if (document.hidden) return;
-  cys[cyc].classList.remove('on'); cyc = (cyc + 1) % cys.length; cys[cyc].classList.add('on');
-}, 3000);
-
-/* ---------- muted previews play while in view ---------- */
-var vids = [], cvs = [];
-$$('[data-pv]').forEach(function (v) { vids[+v.dataset.pv] = v; v.muted = true; v.defaultMuted = true; });
-$$('[data-glow]').forEach(function (c) { cvs[+c.dataset.glow] = c; });
-var thIndex = -1;
-if ('IntersectionObserver' in window) {
-  var vio = new IntersectionObserver(function (es) {
-    es.forEach(function (e) {
-      var v = e.target, i = +v.dataset.pv; v.inView = e.isIntersecting;
-      if (thIndex === i) return;
-      if (e.isIntersecting && !reduce) { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-      else v.pause();
-    });
-  }, { threshold: 0.3 });
-  vids.forEach(function (v) { vio.observe(v); });
-}
-
-/* ---------- full-screen player ---------- */
-var th = $('#th'), thv = $('#th-video'), stage = $('#th-stage'), seek = $('#th-seek'), seeking = false, lastFocus = null;
-var bToggle = $('#th-toggle'), bMute = $('#th-mute'), tTime = $('#th-time');
-function sync() {
-  bToggle.textContent = thv.ended ? 'Replay' : (thv.paused ? 'Play' : 'Pause');
-  bMute.textContent = thv.muted ? 'Unmute' : 'Mute';
-  var d = thv.duration || 0;
-  if (!seeking && d) seek.value = Math.round(thv.currentTime / d * 1000);
-  tTime.textContent = fmt(thv.currentTime) + ' / ' + fmt(d);
-}
-function openTh(i) {
-  if (thIndex >= 0) return;
-  thIndex = i; lastFocus = document.activeElement;
-  var f = FILMS[i]; if (vids[i]) vids[i].pause();
-  $('#th-n').textContent = f.n; $('#th-name').textContent = f.title;
-  $('#th-screen').style.boxShadow = '0 0 160px -10px ' + f.tint + '80';
-  thv.poster = f.poster; thv.src = f.video; thv.currentTime = 0; thv.muted = false; thv.volume = 1;
-  th.hidden = false; th.classList.add('open'); document.body.style.overflow = 'hidden';
-  var p = thv.play(); if (p && p.catch) p.catch(function () { thv.muted = true; thv.play().catch(function () {}); sync(); });
-  sync(); $('#th-close').focus();
-}
-function closeTh() {
-  if (thIndex < 0) return;
-  try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {}
-  thv.pause(); thv.removeAttribute('src'); thv.load();
-  th.hidden = true; th.classList.remove('open'); document.body.style.overflow = '';
-  var v = vids[thIndex]; thIndex = -1;
-  if (v && v.inView && !reduce) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-  if (lastFocus && lastFocus.focus) lastFocus.focus();
-}
-function toggle() { if (thv.paused || thv.ended) { if (thv.ended) thv.currentTime = 0; thv.play().catch(function () {}); } else thv.pause(); }
-$$('[data-open]').forEach(function (b) { b.addEventListener('click', function () { openTh(+b.dataset.open); }); });
-$('#th-close').addEventListener('click', closeTh);
-bToggle.addEventListener('click', toggle);
-thv.addEventListener('click', toggle);
-bMute.addEventListener('click', function () { thv.muted = !thv.muted; });
-$('#th-full').addEventListener('click', function () {
-  try { if (document.fullscreenElement) document.exitFullscreen(); else if (stage.requestFullscreen) stage.requestFullscreen().catch(function () {}); } catch (e) {}
-});
-['play', 'pause', 'ended', 'timeupdate', 'loadedmetadata', 'volumechange'].forEach(function (ev) { thv.addEventListener(ev, sync); });
-seek.addEventListener('input', function () { seeking = true; if (thv.duration) thv.currentTime = seek.value / 1000 * thv.duration; });
-seek.addEventListener('change', function () { seeking = false; });
-th.addEventListener('click', function (e) { if (e.target === th) closeTh(); });
-th.addEventListener('keydown', function (e) {
-  if (e.key === 'Escape') { e.preventDefault(); closeTh(); }
-  else if (e.key === ' ' && e.target.tagName !== 'BUTTON' && e.target.tagName !== 'INPUT') { e.preventDefault(); toggle(); }
-  else if (e.key === 'Tab') {
-    var fs = $$('button,input', th), first = fs[0], last = fs[fs.length - 1];
-    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    let theme = 'light';
+    try { if (localStorage.getItem('pws-theme') === 'dark') theme = 'dark'; } catch (e) {}
+    this.state = { theme: theme, stage: 0, heroOn: false, seen: {}, active: -1, th: -1, playing: false, ended: false, muted: false, cur: 0, dur: 0 };
+    this.vids = []; this.cvs = []; this.secs = {}; this.glows = []; this.pts = null; this.mouse = [0, 0]; this.sm = [0, 0]; this.morph = 0;
+    const self = this;
+    this.vidRef = [0, 1, 2, 3].map(function (i) { return function (el) { if (el) self.vids[i] = el; }; });
+    this.cvRef = [0, 1, 2, 3].map(function (i) { return function (el) { if (el) self.cvs[i] = el; }; });
+    this.secRef = {};
+    ['hero', 'f0', 'f1', 'f2', 'f3', 'coal'].forEach(function (k) { self.secRef[k] = function (el) { if (el) self.secs[k] = el; }; });
+    this.heroCvRef = function (el) {
+      if (!el || self.heroCv === el) return;
+      self.heroCv = el;
+      el.addEventListener('webglcontextlost', function (e) { e.preventDefault(); self.pts = null; self.setState({ heroOn: false }); }, false);
+      el.addEventListener('webglcontextrestored', function () { self.initPoints(); }, false);
+    };
+    this.thvRef = function (el) { self.thv = el || null; };
+    this.closeRef = function (el) { self.closeBtn = el || null; };
+    this.stageRef = function (el) { self.stage = el || null; };
+    this.opens = [0, 1, 2, 3].map(function (i) { return function () { self.openTheater(i); }; });
+    this.tick = this.tick.bind(this);
+    this.closeTh = this.closeTheater.bind(this);
+    this.toggleTheme = function () {
+      const next = self.state.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('pws-theme', next); } catch (e) {}
+      self.setState({ theme: next });
+    };
+    this.toggle = function () { const v = self.thv; if (!v) return; if (v.paused || v.ended) { if (v.ended) v.currentTime = 0; const p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); };
+    this.toggleMute = function () { const v = self.thv; if (v) v.muted = !v.muted; };
+    this.fullscreen = function () { try { if (document.fullscreenElement) document.exitFullscreen(); else if (self.stage && self.stage.requestFullscreen) { const p = self.stage.requestFullscreen(); if (p && p.catch) p.catch(function () {}); } } catch (e) {} };
+    this.onSeek = function (e) { const v = self.thv; if (v && v.duration) { v.currentTime = (+e.target.value / 1000) * v.duration; self.setState({ cur: v.currentTime }); } };
+    this.onVPlay = function () { self.setState({ playing: true, ended: false }); };
+    this.onVPause = function () { self.setState({ playing: false }); };
+    this.onVEnded = function () { self.setState({ playing: false, ended: true }); };
+    this.onVTime = function () { const v = self.thv; if (v) self.setState({ cur: v.currentTime || 0, dur: v.duration || 0 }); };
+    this.onVVol = function () { const v = self.thv; if (v) self.setState({ muted: v.muted }); };
+    this.onBackdrop = function (e) { if (e.target === e.currentTarget) self.closeTheater(); };
+    this.onThKey = function (e) {
+      if (e.key === 'Escape') { e.preventDefault(); self.closeTheater(); }
+      else if (e.key === ' ' && e.target.tagName !== 'BUTTON' && e.target.tagName !== 'INPUT') { e.preventDefault(); self.toggle(); }
+    };
+    this.onHeroMove = function (e) { const r = e.currentTarget.getBoundingClientRect(); self.mouse = [((e.clientX - r.left) / r.width) * 2 - 1, ((e.clientY - r.top) / Math.min(r.height, window.innerHeight)) * 2 - 1]; };
   }
-});
 
-/* ---------- WebGL: studio floor + breathing dot grids ---------- */
-var heroCv = $('#heroCv'), hero = $('#hero'), floor = null, glows = [], mouse = [0, 0], sm = [0, 0], time = 0;
-var glOpts = { antialias: false, alpha: false, premultipliedAlpha: false, powerPreference: 'low-power' };
-if (hero) hero.addEventListener('pointermove', function (e) {
-  var r = hero.getBoundingClientRect(); mouse = [((e.clientX - r.left) / r.width) * 2 - 1, ((e.clientY - r.top) / r.height) * 2 - 1];
-}, { passive: true });
-try {
-  var gl0 = heroCv && heroCv.getContext('webgl', glOpts);
-  if (gl0 && gl0.getExtension('OES_standard_derivatives')) {
-    var u0 = makeProgram(gl0, FLOOR_F);
-    gl0.uniform3fv(u0.uBg, hex('#111110')); gl0.uniform3fv(u0.uBg2, hex('#191918')); gl0.uniform3fv(u0.uLine, hex('#494844'));
-    gl0.uniform3fv(u0.uA, hex('#3fb6b0')); gl0.uniform3fv(u0.uB, hex('#7fd6d1'));
-    floor = { gl: gl0, u: u0 };
+  motionOff() { return this.props.motion === false || (typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches); }
+  isDark() { return this.state.theme === 'dark'; }
+  tok(name) { try { return getComputedStyle(this.heroCv || document.documentElement).getPropertyValue(name).trim(); } catch (e) { return ''; } }
+
+  componentDidMount() {
+    const self = this;
+    this.reduce = this.motionOff();
+    if (this.reduce || typeof IntersectionObserver === 'undefined') {
+      this.setState({ seen: { hero: true, f0: true, f1: true, f2: true, f3: true, coal: true } });
+    } else {
+      this.io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          const k = e.target.getAttribute('data-key'); self.io.unobserve(e.target);
+          const seen = Object.assign({}, self.state.seen); seen[k] = true; self.setState({ seen: seen });
+        });
+      }, { rootMargin: '0px 0px -10% 0px' });
+      Object.keys(this.secs).forEach(function (k) { self.io.observe(self.secs[k]); });
+    }
+    if (typeof IntersectionObserver !== 'undefined') {
+      this.vio = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          const i = self.vids.indexOf(e.target); if (i < 0) return;
+          e.target.inView = e.isIntersecting;
+          if (self.state.th === i) return;
+          if (e.isIntersecting && !self.reduce) { e.target.muted = true; const p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+          else e.target.pause();
+        });
+      }, { threshold: 0.3 });
+    }
+    this.vids.forEach(function (v) { if (!v) return; v.muted = true; v.defaultMuted = true; if (self.vio) self.vio.observe(v); });
+    try { this.sampler = document.createElement('canvas'); this.sampler.width = 24; this.sampler.height = 14; this.sctx = this.sampler.getContext('2d', { willReadFrequently: true }); } catch (e) { this.sctx = null; }
+    this.time = 0;
+    this.initPoints();
+    this.initGlows();
+    this.last = performance.now();
+    this.raf = requestAnimationFrame(this.tick);
   }
-} catch (e) { floor = null; }
-cvs.forEach(function (cv, i) {
-  try {
-    if (getComputedStyle(cv).display === 'none') return;
-    var gl = cv.getContext('webgl', glOpts); if (!gl) return;
-    var u = makeProgram(gl, GLOW_F), base = hex(FILMS[i].tint);
-    glows[i] = { gl: gl, u: u, light: 0, reveal: 0, tint: base.slice(), target: base.slice(), base: base, sampleAt: 0, phase: i * 1.7 };
-  } catch (e) {}
-});
-var sampler = document.createElement('canvas'); sampler.width = 24; sampler.height = 14;
-var sctx = null; try { sctx = sampler.getContext('2d', { willReadFrequently: true }); } catch (e) {}
-function sizeCanvas(cv, scale) {
-  var w = Math.max(2, Math.round(cv.clientWidth * scale)), h = Math.max(2, Math.round(cv.clientHeight * scale));
-  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
-}
-var counter = $('#counter'), active = -2, last = performance.now();
-function tick(now) {
-  requestAnimationFrame(tick);
-  var dt = Math.min(0.05, (now - last) / 1000); last = now;
-  if (document.hidden || thIndex >= 0) return;
-  if (!reduce) time += dt;
-  var H = innerHeight, mid = H / 2;
-  sm[0] += (mouse[0] - sm[0]) * Math.min(1, dt * 4); sm[1] += (mouse[1] - sm[1]) * Math.min(1, dt * 4);
-  if (floor) {
-    var r = heroCv.getBoundingClientRect();
-    if (r.bottom > 0 && r.top < H) {
-      sizeCanvas(heroCv, Math.min(window.devicePixelRatio || 1, 1.5));
-      var g0 = floor.gl; g0.viewport(0, 0, heroCv.width, heroCv.height);
-      g0.uniform2f(floor.u.uRes, heroCv.width, heroCv.height); g0.uniform1f(floor.u.uTime, time);
-      g0.uniform1f(floor.u.uScroll, -r.top); g0.uniform2f(floor.u.uMouse, sm[0], sm[1]);
-      g0.drawArrays(g0.TRIANGLE_STRIP, 0, 4);
+
+  componentWillUnmount() {
+    cancelAnimationFrame(this.raf);
+    if (this.io) this.io.disconnect(); if (this.vio) this.vio.disconnect();
+  }
+
+  componentDidUpdate(prevProps, prevState) {
+    if (prevState.theme !== this.state.theme) this.applyPointsTheme();
+    if (prevState.th !== this.state.th && this.state.th >= 0) {
+      const v = this.thv, self = this;
+      if (v) {
+        v.muted = false; v.volume = 1; try { v.currentTime = 0; } catch (e) {}
+        const p = v.play(); if (p && p.catch) p.catch(function () { v.muted = true; v.play().catch(function () {}); self.setState({ muted: true }); });
+      }
+      if (this.closeBtn) this.closeBtn.focus();
     }
   }
-  var best = -1, bd = 1e9;
-  vids.forEach(function (v, i) {
-    var vr = v.getBoundingClientRect(), at = Math.abs((vr.top + vr.height / 2 - mid) / H);
-    if (at < bd && at < 0.6) { bd = at; best = i; }
-    var g = glows[i], cv = cvs[i]; if (!g || !cv) return;
-    if (vr.bottom < -H * 0.8 || vr.top > H * 1.8) return;
-    var cr = cv.getBoundingClientRect();
-    if (vr.top < H * 0.9) g.reveal = reduce ? 1 : Math.min(1, g.reveal + dt / 1.3);
-    var focus = 1 - sstep(0.12, 0.75, at);
-    g.light += (focus - g.light) * (reduce ? 1 : Math.min(1, dt * 5));
-    if (sctx && !v.paused && v.readyState >= 2 && now - g.sampleAt > 350) {
-      g.sampleAt = now;
+
+  openTheater(i) {
+    if (this.state.th >= 0) return;
+    this.lastFocus = document.activeElement;
+    const pv = this.vids[i]; if (pv) pv.pause();
+    this.setState({ th: i, cur: 0, dur: 0, playing: false, ended: false, muted: false });
+  }
+
+  closeTheater() {
+    const i = this.state.th; if (i < 0) return;
+    try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {}
+    if (this.thv) this.thv.pause();
+    this.setState({ th: -1 });
+    const pv = this.vids[i];
+    if (pv && pv.inView && !this.reduce) { pv.muted = true; const p = pv.play(); if (p && p.catch) p.catch(function () {}); }
+    if (this.lastFocus && this.lastFocus.focus) this.lastFocus.focus();
+  }
+
+  /* Transparent canvas over the section's own background: if WebGL is missing,
+     lost or broken, the hero simply shows its plain background and stays readable. */
+  initPoints() {
+    this.pts = null;
+    try {
+      const cv = this.heroCv; if (!cv) return;
+      const gl = cv.getContext('webgl', { antialias: false, alpha: true, premultipliedAlpha: true, depth: false, stencil: false, powerPreference: 'low-power' });
+      if (!gl || gl.isContextLost()) return;
+      const prog = compile(gl, PTS_V, PTS_F);
+      const small = window.innerWidth < 860 || (typeof matchMedia !== 'undefined' && matchMedia('(pointer: coarse)').matches);
+      const NX = small ? 120 : 210, NY = small ? 80 : 140, data = new Float32Array(NX * NY * 2);
+      let k = 0;
+      for (let y = 0; y < NY; y++) for (let x = 0; x < NX; x++) { data[k++] = (x / (NX - 1)) * 2 - 1; data[k++] = (y / (NY - 1)) * 2 - 1; }
+      const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+      const loc = gl.getAttribLocation(prog.p, 'aG'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+      gl.enable(gl.BLEND); gl.disable(gl.DEPTH_TEST);
+      this.pts = { gl: gl, u: prog.u, count: NX * NY, time: 0, checked: false };
+      this.applyPointsTheme();
+    } catch (e) { this.pts = null; }
+  }
+
+  applyPointsTheme() {
+    const P = this.pts; if (!P) return;
+    const gl = P.gl, dark = this.isDark();
+    gl.uniform3fv(P.u.uFg, hex(this.tok('--fg') || (dark ? '#eeeeec' : '#1c1c19')));
+    gl.uniform3fv(P.u.uAcc, hex(this.tok('--accent') || (dark ? '#3fb6b0' : '#0b7671')));
+    gl.uniform1f(P.u.uDark, dark ? 1 : 0);
+    if (dark) gl.blendFunc(gl.ONE, gl.ONE); else gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  }
+
+  initGlows() {
+    const self = this, opts = { antialias: false, alpha: false, depth: false, stencil: false, powerPreference: 'low-power' };
+    this.cvs.forEach(function (cv, i) {
       try {
-        sctx.drawImage(v, 0, 0, 24, 14);
-        var px = sctx.getImageData(0, 0, 24, 14).data, rr = 0, gg = 0, bb = 0, ws = 0;
-        for (var k = 0; k < px.length; k += 4) {
-          var R0 = px[k] / 255, G0 = px[k + 1] / 255, B0 = px[k + 2] / 255;
-          var mx = Math.max(R0, G0, B0), mn = Math.min(R0, G0, B0), l = (mx + mn) / 2;
-          var sat = mx === mn ? 0 : (mx - mn) / (1 - Math.abs(2 * l - 1));
-          var w = sat * sat * (l > 0.12 && l < 0.9 ? 1 : 0.1);
-          rr += R0 * w; gg += G0 * w; bb += B0 * w; ws += w;
-        }
-        if (ws > 4) {
-          var m = Math.max(rr, gg, bb) / ws || 1, k2 = Math.min(1, ws / 40), live = [rr / ws / m, gg / ws / m, bb / ws / m];
-          g.target = [0, 1, 2].map(function (c) { return g.base[c] * (1 - 0.7 * k2) + live[c] * 0.85 * 0.7 * k2; });
-        } else g.target = g.base.slice();
-      } catch (err) { sctx = null; }
-    }
-    var kt = reduce ? 1 : Math.min(1, dt * 1.6);
-    for (var c = 0; c < 3; c++) g.tint[c] += (g.target[c] - g.tint[c]) * kt;
-    var sc = Math.min(Math.min(window.devicePixelRatio || 1, 1.5), 2600 / Math.max(1, cr.width));
-    sizeCanvas(cv, sc);
-    var gl = g.gl; gl.viewport(0, 0, cv.width, cv.height);
-    var e = 1 - Math.pow(1 - g.reveal, 3);
-    gl.uniform3f(g.u.uTint, g.tint[0], g.tint[1], g.tint[2]);
-    gl.uniform1f(g.u.uTime, reduce ? 1.2 : time + g.phase);
-    gl.uniform1f(g.u.uPitch, 14);
-    gl.uniform1f(g.u.uScale, cv.width / Math.max(1, cr.width));
-    gl.uniform2f(g.u.uCanvas, cr.width, cr.height);
-    gl.uniform4f(g.u.uRect, vr.left - cr.left, vr.top - cr.top, vr.width, vr.height);
-    gl.uniform1f(g.u.uI, (0.3 + 0.7 * g.light) * e);
-    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-  });
-  if (best !== active) { active = best; counter.textContent = best >= 0 ? FILMS[best].n + ' / 04' : '00 / 04'; }
-}
-requestAnimationFrame(tick);
+        if (!cv || getComputedStyle(cv).display === 'none') return;
+        const gl = cv.getContext('webgl', opts); if (!gl) return;
+        const prog = compile(gl, VERT, GLOW_F);
+        const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+        const loc = gl.getAttribLocation(prog.p, 'aPos'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+        const base = hex(FILMS[i].tint);
+        self.glows[i] = { gl: gl, u: prog.u, light: 0, reveal: 0, tint: base.slice(), target: base.slice(), base: base, sampleAt: 0, phase: i * 1.7 };
+        cv.addEventListener('webglcontextlost', function (e) { e.preventDefault(); self.glows[i] = null; cv.style.visibility = 'hidden'; }, false);
+      } catch (e) {}
+    });
+  }
 
+  sizeCanvas(cv, scale) {
+    const w = Math.max(2, Math.round(cv.clientWidth * scale)), h = Math.max(2, Math.round(cv.clientHeight * scale));
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+  }
+
+  drawPoints(dt, H) {
+    const P = this.pts, cv = this.heroCv, sec = this.secs.hero; if (!P || !cv || !sec) return;
+    const cr = cv.getBoundingClientRect(); if (cr.bottom < 0 || cr.top > H || cr.width < 4) return;
+    const sr = sec.getBoundingClientRect(), wide = window.innerWidth >= 860;
+    let target;
+    if (wide) { const span = Math.max(1, sr.height - H); target = Math.max(0, Math.min(1, -sr.top / span)) * 2; }
+    else { target = this.reduce ? 0 : Math.floor((P.time / 4.5) % 3); }
+    this.morph += (target - this.morph) * (this.reduce ? 1 : Math.min(1, dt * 3.2));
+    if (!this.reduce) P.time += dt;
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.75);
+    this.sizeCanvas(cv, dpr);
+    const gl = P.gl, u = P.u;
+    gl.viewport(0, 0, cv.width, cv.height);
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform1f(u.uT, P.time); gl.uniform1f(u.uM, this.morph);
+    gl.uniform1f(u.uAsp, cv.width / Math.max(1, cv.height));
+    gl.uniform1f(u.uPx, (wide ? 2.3 : 1.9) * dpr);
+    gl.uniform2f(u.uMouse, this.sm[0], this.sm[1]);
+    gl.uniform2f(u.uShift, wide ? 0.34 : 0, wide ? -0.04 : 0.02);
+    gl.drawArrays(gl.POINTS, 0, P.count);
+    if (!P.checked) {
+      P.checked = true;
+      if (gl.getError() === gl.NO_ERROR) this.setState({ heroOn: true }); else this.pts = null;
+    }
+  }
+
+  tick(now) {
+    this.raf = requestAnimationFrame(this.tick);
+    const dt = Math.min(0.05, (now - this.last) / 1000); this.last = now;
+    if (document.hidden || this.state.th >= 0) return;
+    if (!this.reduce) this.time += dt;
+    const H = window.innerHeight, mid = H / 2, reduce = this.reduce, self = this;
+    const strength = this.props.glow == null ? 0.5 : this.props.glow, light = this.isDark() ? 0 : 1;
+    this.sm[0] += (this.mouse[0] - this.sm[0]) * Math.min(1, dt * 3); this.sm[1] += (this.mouse[1] - this.sm[1]) * Math.min(1, dt * 3);
+    this.drawPoints(dt, H);
+    let best = -1, bd = 1e9;
+    this.glows.forEach(function (g, i) {
+      const cv = self.cvs[i], v = self.vids[i]; if (!g || !cv || !v) return;
+      const vr = v.getBoundingClientRect();
+      const t = (vr.top + vr.height / 2 - mid) / H, at = Math.abs(t);
+      if (at < bd && at < 0.6) { bd = at; best = i; }
+      if (vr.bottom < -H * 0.6 || vr.top > H * 1.6) return;
+      const cr = cv.getBoundingClientRect();
+      if (vr.top < H * 0.9) g.reveal = reduce ? 1 : Math.min(1, g.reveal + dt / 1.3);
+      const focus = 1 - sstep(0.12, 0.75, at);
+      g.light += (focus - g.light) * (reduce ? 1 : Math.min(1, dt * 5));
+      self.sizeCanvas(cv, Math.min(Math.min(window.devicePixelRatio || 1, 1.5), 2400 / Math.max(1, cr.width)));
+      const gl = g.gl; gl.viewport(0, 0, cv.width, cv.height);
+      if (self.sctx && !v.paused && v.readyState >= 2 && now - g.sampleAt > 400) {
+        g.sampleAt = now;
+        try {
+          self.sctx.drawImage(v, 0, 0, 24, 14);
+          const px = self.sctx.getImageData(0, 0, 24, 14).data;
+          let r = 0, gg = 0, b = 0, wsum = 0;
+          for (let k = 0; k < px.length; k += 4) {
+            const R0 = px[k] / 255, G0 = px[k + 1] / 255, B0 = px[k + 2] / 255;
+            const mx = Math.max(R0, G0, B0), mn = Math.min(R0, G0, B0), l = (mx + mn) / 2;
+            const sat = mx === mn ? 0 : (mx - mn) / (1 - Math.abs(2 * l - 1));
+            const w = sat * sat * (l > 0.12 && l < 0.9 ? 1 : 0.1);
+            r += R0 * w; gg += G0 * w; b += B0 * w; wsum += w;
+          }
+          if (wsum > 4) {
+            const m = Math.max(r, gg, b) / wsum || 1, k2 = Math.min(1, wsum / 40);
+            const live = [r / wsum / m, gg / wsum / m, b / wsum / m];
+            g.target = [0, 1, 2].map(function (c) { return g.base[c] * (1 - 0.6 * k2) + live[c] * 0.85 * 0.6 * k2; });
+          } else g.target = g.base.slice();
+        } catch (err) { self.sctx = null; }
+      }
+      const kt = reduce ? 1 : Math.min(1, dt * 1.6);
+      for (let c = 0; c < 3; c++) g.tint[c] += (g.target[c] - g.tint[c]) * kt;
+      const u = g.u, e = 1 - Math.pow(1 - g.reveal, 3);
+      gl.uniform3f(u.uTint, g.tint[0], g.tint[1], g.tint[2]);
+      gl.uniform1f(u.uTime, reduce ? 1.2 : self.time + g.phase);
+      gl.uniform1f(u.uPitch, 16);
+      gl.uniform1f(u.uScale, cv.width / Math.max(1, cr.width));
+      gl.uniform1f(u.uLight, light);
+      gl.uniform2f(u.uCanvas, cr.width, cr.height);
+      gl.uniform4f(u.uRect, vr.left - cr.left, vr.top - cr.top, vr.width, vr.height);
+      gl.uniform1f(u.uI, (0.25 + 0.75 * g.light) * e * strength);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    });
+    if (best !== this.state.active) this.setState({ active: best });
+  }
+
+  renderVals() {
+    const s = this.state, reduce = this.reduce, dark = s.theme === 'dark';
+    function words(sp, key, label, stagger) {
+      const on = !!s.seen[key] || reduce;
+      return { label: label, words: sp.map(function (w) { return { chars: w.map(function (ch) {
+        return { c: ch.c, style: 'display: inline-block; transform: ' + (on ? 'none' : 'translateY(112%) rotate(6deg)') + '; transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1) ' + (ch.i * stagger) + 'ms' };
+      }) }; }) };
+    }
+    const rv = {};
+    ['hero', 'f0', 'f1', 'f2', 'f3', 'coal'].forEach(function (k) { const on = !!s.seen[k] || reduce; rv[k] = { op: on ? 1 : 0, ty: on ? '0px' : '24px' }; });
+    const vals = {
+      theme: s.theme,
+      themeLabel: dark ? 'Switch to light mode' : 'Switch to dark mode',
+      themePressed: dark ? 'true' : 'false',
+      toggleTheme: this.toggleTheme,
+      heroCvClass: 'hero-cv' + (s.heroOn ? ' on' : ''),
+      hero: words(SPLIT_HERO, 'hero', HERO, 20),
+      rv: rv, secRef: this.secRef, heroCvRef: this.heroCvRef, onHeroMove: this.onHeroMove,
+      thOpen: s.th >= 0, thvRef: this.thvRef, closeRef: this.closeRef, stageRef: this.stageRef,
+      th: s.th >= 0 ? Object.assign({ label: 'Film ' + FILMS[s.th].n + ', ' + FILMS[s.th].title, halo: FILMS[s.th].tint + '80' }, FILMS[s.th]) : { label: '', n: '', title: '', video: '', poster: '', halo: 'transparent' },
+      closeTh: this.closeTh, toggle: this.toggle, toggleMute: this.toggleMute, fullscreen: this.fullscreen, onSeek: this.onSeek,
+      onVPlay: this.onVPlay, onVPause: this.onVPause, onVEnded: this.onVEnded, onVTime: this.onVTime, onVVol: this.onVVol,
+      onBackdrop: this.onBackdrop, onThKey: this.onThKey,
+      toggleLabel: s.ended ? 'Replay' : (s.playing ? 'Pause' : 'Play'),
+      muteLabel: s.muted ? 'Unmute' : 'Mute',
+      seekVal: s.dur ? Math.round((s.cur / s.dur) * 1000) : 0,
+      timeLabel: fmt(s.cur) + ' / ' + fmt(s.dur)
+    };
+    for (let i = 0; i < 4; i++) {
+      vals['t' + i] = words(SPLIT_TITLES[i], 'f' + i, FILMS[i].title, 18);
+      vals['vidRef' + i] = this.vidRef[i]; vals['cvRef' + i] = this.cvRef[i]; vals['open' + i] = this.opens[i];
+    }
+    return vals;
+  }
+}
+(function () {
+  var host = document.getElementById('app');
+  var comp = window.dcMount(Component, document.getElementById('dc'), host, {"glow": 0.5, "motion": true});
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function syncMeta() { if (meta) meta.content = comp.state.theme === 'dark' ? '#111110' : '#fafaf9'; }
+  syncMeta();
+  var cdu = comp.componentDidUpdate;
+  comp.componentDidUpdate = function (p, s) { if (cdu) cdu.call(comp, p, s); syncMeta(); };
 })();
 </script>
 </body>
