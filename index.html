@@ -362,7 +362,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
   IfBlock.prototype.release = function () { if (this.inner) this.inner.release(); };
 
   function renderChildren(src, dst, block) {
-    var kids = src.content ? src.content.childNodes : src.childNodes;
+    var kids = src.content instanceof DocumentFragment ? src.content.childNodes : src.childNodes;
     for (var i = 0; i < kids.length; i++) renderNode(kids[i], dst, block);
   }
 
