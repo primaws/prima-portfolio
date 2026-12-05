@@ -66,12 +66,14 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 </div>
 <a href="https://www.credly.com/badges/a6812cb3-4ea7-4d04-8253-3d67051f788a/public_url" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 4px 16px 4px 4px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--chip-bg); color: var(--fg); text-decoration: none"><img src="assets/claude-certified-architect.png" alt="" style="display: block; width: 40px; height: 40px; object-fit: contain"><span style="font-size: 13px; line-height: 16px; font-weight: 500">Claude Certified Architect, Foundations<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (verify on Credly, opens in a new tab)</span></span></a>
 </div>
-<h1 id="hero-title" aria-label="{{ hero.label }}" style="margin: 0; max-width: 11ch; font-size: clamp(44px, 7vw, 112px); line-height: 0.95; font-weight: 400; letter-spacing: -0.055em; color: var(--fg)">
-<sc-for list="{{ hero.words }}" as="w" hint-placeholder-count="4">
+<h1 id="hero-title" aria-label="{{ hero.label }}" style="margin: 0; max-width: none; font-size: clamp(44px, 7vw, 112px); line-height: 0.95; font-weight: 400; letter-spacing: -0.055em; color: var(--fg)">
+<sc-for list="{{ hero.lines }}" as="ln" hint-placeholder-count="2"><span style="display: block">
+<sc-for list="{{ ln.words }}" as="w" hint-placeholder-count="3">
 <span aria-hidden="true" style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0.04em 0.03em 0.14em; margin: -0.04em 0.22em -0.14em -0.03em">
 <sc-for list="{{ w.chars }}" as="ch" hint-placeholder-count="5"><span style="{{ ch.style }}">{{ ch.c }}</span></sc-for>
 </span>
 </sc-for>
+</span></sc-for>
 </h1>
 <p style="margin: 0; max-width: 44ch; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.45; color: var(--muted)">I design software for mines, banks and insurers, where a mistake costs money or someone’s safety.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
@@ -121,7 +123,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 </div>
 <div style="flex: 1.3 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <dl style="margin: 0; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Problem</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Finance teams and mine planners won’t act on AI answers they can’t check.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">My role</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Led design for both products, from research to production code.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 2px 16px"><dt style="flex: 0 0 104px; margin: 0; font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted)">Key decision</dt><dd style="flex: 1 1 260px; min-width: 0; margin: 0; font-size: 16px; line-height: 24px; color: var(--fg)">Every answer shows its sources and confidence. Rain forecasts are scored against real rainfall.</dd></div></dl>
-<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">~252 hrs</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">of finance staff time saved per month</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">76–84%</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">rainfall accuracy, in mm</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">backtest range, 2024–25 data</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">+26 pts</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">higher rainfall accuracy</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">vs. the 2025 forecast in use</p></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">~252 hrs</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">of finance staff time a month</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">projected saving, not yet measured</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">76–84%</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">rainfall accuracy, in mm</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">backtest range, 2024–25 data</p></div><div style="flex: 1 1 150px; min-width: 0; border-top: 1px solid var(--line-strong); padding-top: 10px"><p style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">+26 pts</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 20px; color: var(--fg)">higher rainfall accuracy</p><p style="margin: 4px 0 0; font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; line-height: 16px; color: var(--subtle)">vs. the 2025 forecast in use</p></div></div>
 </div>
 </div>
 </div>
@@ -454,7 +456,8 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 </script>
 <script>
 const FILMS = [{"n": "01", "title": "AI answers you can check", "dur": "00:48", "video": "assets/ai-products-film.mp4", "poster": "assets/ai-products-poster.jpg", "tint": "#4bc8d4"}, {"n": "02", "title": "One system to run a coal mine", "dur": "00:47", "video": "assets/the-pit.mp4", "poster": "assets/the-pit.jpg", "tint": "#dd8975"}, {"n": "03", "title": "Coal shipping permits in 3 days", "dur": "00:44", "video": "assets/the-river.mp4", "poster": "assets/the-river.jpg", "tint": "#888fcf"}, {"n": "04", "title": "Car loans approved at the dealer", "dur": "00:46", "video": "assets/the-studio.mp4", "poster": "assets/the-studio.jpg", "tint": "#c2384f"}];
-const HERO = 'I design for the real world, not the demo.';
+const HERO_LINES = ['Calm, clear design', 'for high-stakes work.'];
+const HERO = HERO_LINES.join(' ');
 
 /* ---------- hero: 3D point field that morphs mine -> water -> market ---------- */
 const PTS_V = [
@@ -514,7 +517,7 @@ function sstep(a, b, x) { const t = Math.max(0, Math.min(1, (x - a) / (b - a)));
 function fmt(s) { s = Math.max(0, Math.round(s || 0)); return ('0' + Math.floor(s / 60)).slice(-2) + ':' + ('0' + (s % 60)).slice(-2); }
 function hex(h) { h = (h || '#000000').trim(); return [parseInt(h.slice(1, 3), 16) / 255, parseInt(h.slice(3, 5), 16) / 255, parseInt(h.slice(5, 7), 16) / 255]; }
 function split(text) { let k = 0; return text.split(' ').map(function (w) { return Array.from(w).map(function (c) { return { c: c, i: k++ }; }); }); }
-const SPLIT_HERO = split(HERO);
+const SPLIT_HERO_LINES = (function () { let k = 0; return HERO_LINES.map(function (t) { return t.split(' ').map(function (w) { return Array.from(w).map(function (c) { return { c: c, i: k++ }; }); }); }); })();
 const SPLIT_TITLES = FILMS.map(function (f) { return split(f.title); });
 
 function compile(gl, vs, fs) {
@@ -797,7 +800,7 @@ class Component extends DCLogic {
       themePressed: dark ? 'true' : 'false',
       toggleTheme: this.toggleTheme,
       heroCvClass: 'hero-cv' + (s.heroOn ? ' on' : ''),
-      hero: words(SPLIT_HERO, 'hero', HERO, 20),
+      hero: { label: HERO, lines: SPLIT_HERO_LINES.map(function (sp) { return { words: words(sp, 'hero', HERO, 20).words }; }) },
       rv: rv, secRef: this.secRef, heroCvRef: this.heroCvRef, onHeroMove: this.onHeroMove,
       thOpen: s.th >= 0, thvRef: this.thvRef, closeRef: this.closeRef, stageRef: this.stageRef,
       th: s.th >= 0 ? Object.assign({ label: 'Film ' + FILMS[s.th].n + ', ' + FILMS[s.th].title, halo: FILMS[s.th].tint + '80' }, FILMS[s.th]) : { label: '', n: '', title: '', video: '', poster: '', halo: 'transparent' },
