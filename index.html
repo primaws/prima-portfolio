@@ -36,6 +36,9 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 @media (max-width:760px),(pointer:coarse){.pf [data-glow]{display:none}}
 @media (max-width:560px){.pf .nav-opt{display:none!important}.pf .brand{font-size:15px!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pf *{animation:none!important;transition:none!important}}
+.site-nav{transform:translateY(-100%);opacity:0;pointer-events:none;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s ease}
+.site-nav.on,.site-nav:focus-within{transform:none;opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion: reduce){.site-nav,.site-nav.on,.site-nav:focus-within{transition:none}}
 </style>
 </head>
 <body>
@@ -43,7 +46,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 <noscript><div style="max-width:640px;margin:64px auto;padding:0 24px;font-family:system-ui,sans-serif;line-height:1.5"><h1>Prima Wijaya Siswanto</h1><p>Head of UI/UX, S-Quantum Engine. This portfolio needs JavaScript for its films.</p><p><a href="mailto:primawijayas@gmail.com">primawijayas@gmail.com</a> · <a href="https://linkedin.com/in/primaws">LinkedIn</a></p></div></noscript>
 <template id="dc">
 <div class="pf" data-theme="{{ theme }}" style="position: relative; overflow-x: clip; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, sans-serif; font-size: 16px; line-height: 24px">
-<header style="position: sticky; top: 0; z-index: 20; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: 10px; padding-bottom: 10px; background: var(--header-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line)">
+<header class="{{ navClass }}" style="position: fixed; top: 0; left: 0; right: 0; z-index: 20; padding-left: clamp(16px, 4vw, 64px); padding-right: clamp(16px, 4vw, 64px); padding-top: 10px; padding-bottom: 10px; background: var(--header-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line)">
 <div style="max-width: 1312px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 8px 16px">
 <a href="#top" class="brand" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; line-height: 24px; font-weight: 600; letter-spacing: -0.01em; color: var(--fg); text-decoration: none">Prima Wijaya Siswanto</a>
 <div style="display: flex; align-items: center; gap: 4px 8px">
@@ -535,7 +538,7 @@ class Component extends DCLogic {
     super(props);
     let theme = 'light';
     try { if (localStorage.getItem('pws-theme') === 'dark') theme = 'dark'; } catch (e) {}
-    this.state = { theme: theme, stage: 0, heroOn: false, seen: {}, active: -1, th: -1, playing: false, ended: false, muted: false, cur: 0, dur: 0 };
+    this.state = { theme: theme, stage: 0, heroOn: false, navOn: false, seen: {}, active: -1, th: -1, playing: false, ended: false, muted: false, cur: 0, dur: 0 };
     this.vids = []; this.cvs = []; this.secs = {}; this.glows = []; this.pts = null; this.mouse = [0, 0]; this.sm = [0, 0]; this.morph = 0;
     const self = this;
     this.vidRef = [0, 1, 2, 3].map(function (i) { return function (el) { if (el) self.vids[i] = el; }; });
@@ -582,6 +585,9 @@ class Component extends DCLogic {
 
   componentDidMount() {
     const self = this;
+    this.onNavScroll = function () { const on = (window.scrollY || window.pageYOffset || 0) > 8; if (on !== self.state.navOn) self.setState({ navOn: on }); };
+    window.addEventListener('scroll', this.onNavScroll, { passive: true });
+    this.onNavScroll();
     this.reduce = this.motionOff();
     if (this.reduce || typeof IntersectionObserver === 'undefined') {
       this.setState({ seen: { hero: true, f0: true, f1: true, f2: true, f3: true, coal: true } });
@@ -616,6 +622,7 @@ class Component extends DCLogic {
   }
 
   componentWillUnmount() {
+    if (this.onNavScroll) window.removeEventListener('scroll', this.onNavScroll);
     cancelAnimationFrame(this.raf);
     if (this.io) this.io.disconnect(); if (this.vio) this.vio.disconnect();
   }
@@ -799,6 +806,7 @@ class Component extends DCLogic {
       themeLabel: dark ? 'Switch to light mode' : 'Switch to dark mode',
       themePressed: dark ? 'true' : 'false',
       toggleTheme: this.toggleTheme,
+      navClass: 'site-nav' + (s.navOn ? ' on' : ''),
       heroCvClass: 'hero-cv' + (s.heroOn ? ' on' : ''),
       hero: { label: HERO, lines: SPLIT_HERO_LINES.map(function (sp) { return { words: words(sp, 'hero', HERO, 20).words }; }) },
       rv: rv, secRef: this.secRef, heroCvRef: this.heroCvRef, onHeroMove: this.onHeroMove,
